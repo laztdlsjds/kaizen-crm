@@ -382,10 +382,10 @@ lines = ["# Defects injected (ground truth)", "",
          f"| cuotas.csv | {len(cuotas)} |", f"| tienda.csv | {len(tienda)} |", f"| eventos.csv | {len(eventos)} |",
          f"| **total** | **{len(cuotas) + len(tienda) + len(eventos)}** |", "",
          "## The real people behind the rows", "",
-         f"- Invented people: **{len(people)}** ({len(members)} members, "
+         f"- Invented people: **{len(people)}**, of whom **{len(sources_of)}** appear in at least one file ({len(members)} members, "
          f"{sum(p['kind'] == 'prospect' for p in people)} trial-class prospects, "
          f"{sum(p['kind'] == 'shop_only' for p in people)} online-shop-only buyers, "
-         f"{sum(p['kind'] == 'external' for p in people)} judokas from other clubs who come to seminars/championships)",
+         f"{sum(p['kind'] == 'external' for p in people)} judokas from other clubs who come to seminars/championships; one early member left before the 2024 software change and has no rows)",
          f"- People who appear in more than one file: **{multi}** (in all three: {three})", "",
          "## Defects", "", "| Id | Count | Defect |", "|---|---|---|"]
 for k, (n, desc) in defects.items():
