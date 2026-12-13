@@ -1,6 +1,6 @@
 # AI log
 
-**Tool used:** Claude (Anthropic), in a chat with a code workspace, for almost all of the code: data generator, SQL schema, normalisation, the resolution routine, the Next.js screens and first drafts of these documents. **Decisions that were mine:** the business (a judo club, because I have trained judo for years and know how members actually behave), and *(complete: which other decisions you made or changed — e.g. lifecycle stages, which segments, the name veto, what goes in the export)*.
+**Tool used:** Claude (Anthropic), in a chat with a code workspace, for almost all of the code: data generator, SQL schema, normalisation, the resolution routine, the Next.js screens and first drafts of these documents. **Decisions that were mine:** the business (a judo club, because I have trained judo for years and know how members actually behave), which tools to use (based on what I have built with AI before), name veto and 2 changes in segments
 
 How I worked: one task per prompt, schema pasted every time, and every number on screen checked against a ground truth. The data generator writes down who is really behind every row (`data/truth_rows.csv`), and `tests/evaluate_resolution.sql` grades the identity resolution against it. That test is what caught most of the mistakes below.
 
@@ -24,8 +24,10 @@ How I worked: one task per prompt, schema pasted every time, and every number on
 
 ## What I fixed or decided by hand
 
-*(Write this yourself, in your own words. Only what you actually did.)*
+- I told AI which tools to use and how the process would go
+- I vetoed 2 names, Kaizen sounds good
+- It started with 2 segments it chose without asking, I forgot to mention them so i corrected later
 
 ## One thing I understand now that I did not before
 
-*(Write this yourself. A suggestion to think about: why the email is an attribute and not the key, or why the join between a source row and a person has to be a recorded decision.)*
+How to publish live apps for free
