@@ -55,7 +55,8 @@ select c.contact_id, c.display_name, c.email_norm, c.phone_norm, c.city,
        (c.email_norm is not null and c.consent_email)      as reachable_email,
        (c.phone_norm is not null and c.consent_whatsapp)   as reachable_whatsapp,
        -- fixed 20 % holdout, deterministic per contact (same answer on every machine)
-       (('x' || substr(md5('kaizen-holdout-' || c.contact_id), 1, 7))::bit(28)::int % 100) < 20 as in_control_group
+       (('x' || substr(md5('kaizen-holdout-' || c.contact_id), 1, 7))::bit(28)::int % 100) < 20 as in_control_group,
+       c.name_norm
   from contact c
   cross join asof
   left join agg a       on a.contact_id = c.contact_id
@@ -241,3 +242,12 @@ select q.review_id, q.reason, q.evidence, q.status,
   from review_queue q
   join contact a on a.contact_id = q.contact_a
   join contact b on b.contact_id = q.contact_b;
+
+-- Every source row behind a contact, raw values next to normalised ones (contact detail screen).
+create or replace view contact_source_detail as
+select l.contact_id, l.resolved_contact_id, l.source_name, l.source_row_id, l.source_record_id,
+       l.match_method, l.match_score,
+       s.raw_name, s.raw_email, s.raw_phone, s.raw_city, s.raw_date,
+       s.email_norm, s.phone_norm, s.name_norm, s.occurred_on
+  from contact_source_link l
+  join source_row_norm s using (source_name, source_row_id);
