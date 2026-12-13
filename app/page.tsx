@@ -64,7 +64,7 @@ export default async function Home() {
         ))}
       </div>
 
-      <h2>How 1,476 records became people</h2>
+      <h2>How {int(byOrd(1))} records became {int(byOrd(9))} people</h2>
       <div className="table-wrap">
         <table>
           <thead>
