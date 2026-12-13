@@ -129,7 +129,7 @@ export default function SegmentBuilder({ initial, openedName }: { initial: any; 
             <input type="number" min={0} value={c[f.key] ?? ""} onChange={(e) => set(f.key, e.target.value)} />
           </label>
         ))}
-        <label style={{ gridColumn: "1 / -1" }}>
+        <div className="field" style={{ gridColumn: "1 / -1" }}>
           Lifecycle stage (none ticked = any)
           <span className="checks">
             {Object.keys(LIFECYCLE).map((s) => (
@@ -139,7 +139,7 @@ export default function SegmentBuilder({ initial, openedName }: { initial: any; 
               </label>
             ))}
           </span>
-        </label>
+        </div>
         <label style={{ gridColumn: "1 / -1", flexDirection: "row", alignItems: "center", gap: 8, fontWeight: 400 }}>
           <input type="checkbox" checked={!!c.exclude_control} onChange={(e) => set("exclude_control", e.target.checked)} />
           Hold out the 20 % control group (for journeys: they get nothing, so we can measure the lift)
