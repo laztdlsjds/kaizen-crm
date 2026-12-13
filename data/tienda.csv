@@ -1,0 +1,291 @@
+pedido_id,email_cliente,nombre_envio,ciudad_envio,fecha,producto,categoria,importe_eur,newsletter
+WEB-10200,ELENA.SANTOS17@CORREO.EXAMPLE  ,ELENA SANTOS DOMÍNGUEZ,Madrid,03/01/2024,Judogi blanco,judogi,69.90,false
+WEB-10201,,  Jaime  Rodríguez  Díaz ,Pozuelo de Alarcón,07/01/2024,Camiseta Kaizen,textil,19.90,true
+WEB-10202,Laura.iglesias@mail.example ,LAURA IGLESIAS ROMERO,Majadahonda,09/01/2024,Rodilleras,protecciones,24.00,true
+WEB-10203,Sara.perez66@consultora.example ,SARA PÉREZ GUTIÉRREZ,Madrid,19/01/2024,Protector bucal,protecciones,9.90,true
+WEB-10204,ivan.marin30@mail.example,Iván Marín Domínguez,Madrid,21/01/2024,Judogi azul competición,judogi,119.00,false
+WEB-10205,marta.navarro33@buzon.example,Marta Navarro Molina,Las Rozas,29/01/2024,Chanclas de tatami,textil,14.90,true
+WEB-10206,beatriz.dominguez@post.example,Beatriz Domínguez Sanz,Pozuelo de Alarcón,29/01/2024,Bolsa Kaizen,bolsa,34.90,true
+WEB-10207,carmen.garcia79@mail.example,Carmen García Fernández,Madrid,30/01/2024,Protector bucal,protecciones,9.90,true
+WEB-10208,pablo.morales52@buzon.example,Pablo Morales Ruiz,Getafe,15/02/2024,Judogi azul competición,judogi,119.00,false
+WEB-10209,irene.nunez@correo.example,Irene Núñez Gutiérrez,Las Rozas,26/02/2024,Protector bucal,protecciones,9.90,true
+WEB-10210,jaime.serrano@post.example,Jaime Serrano Sánchez,Madrid,26/02/2024,Protector bucal,protecciones,9.90,false
+WEB-10211,ANDRES.MEDINA@POST.EXAMPLE ,ANDRES MEDINA MARTIN,Madrid,04/03/2024,Judogi blanco,judogi,69.90,true
+WEB-10212,alejandro.gutierrez@oficina.example,Alejandro Gutiérrez Díaz,Las Rozas,22/03/2024,Judogi azul competición,judogi,119.00,true
+WEB-10213,JORGE.MEDINA68@BUZON.EXAMPLE ,JORGE MEDINA PÉREZ,Getafe,04/04/2024,Judogi blanco,judogi,69.90,true
+WEB-10213,JORGE.MEDINA68@BUZON.EXAMPLE ,JORGE MEDINA PÉREZ,Getafe,04/04/2024,Judogi blanco,judogi,69.90,true
+WEB-10214,laura.ortiz31@buzon.example,Laura Ortiz Vázquez,Madrid,08/05/2024,Judogi blanco,judogi,69.90,true
+WEB-10215,Marta.navarro33@buzon.example  ,  Marta  Navarro  Molina ,Las Rozas,08/05/2024,Cinturón,cinturon,12.50,true
+WEB-10216,irene.suarez@post.example,Irene Suárez Serrano,Madrid,11/05/2024,Cinturón,cinturon,12.50,true
+WEB-10217,alvaro.morales89@buzon.example,Álvaro Morales Ortiz,Pozuelo de Alarcón,17/05/2024,Camiseta Kaizen,textil,19.90,true
+WEB-10218,laura.ortega8@correo.example,Laura Ortega Castillo,Alcorcón,23/06/2024,Camiseta Kaizen,textil,19.90,true
+WEB-10219,gonzalo.sanz73@mail.example,Gonzalo Sanz Alonso,Boadilla del Monte,23/06/2024,Rodilleras,protecciones,24.00,false
+WEB-10220,,CRISTINA NAVARRO GIL,Madrid,04/07/2024,Judogi azul competición,judogi,119.00,false
+WEB-10221,marcos.fernandez@correo.example,Marcos Fernández Iglesias,Madrid,04/07/2024,Camiseta Kaizen,textil,19.90,false
+WEB-10222,victor.gil96@post.example,Víctor Gil López,Madrid,05/07/2024,Judogi blanco,judogi,69.90,false
+WEB-10223,,Andrea Ortega,Majadahonda,16/07/2024,Rodilleras,protecciones,24.00,false
+WEB-10224,elena.santos17@correo.example,Elena Santos,Madrid,28/07/2024,Bolsa Kaizen,bolsa,34.90,true
+WEB-10225,rocio.sanchez62@post.example,ROCIO SANCHEZ MUNOZ,Madrid,31/07/2024,Rodilleras,protecciones,24.00,true
+WEB-10225,rocio.sanchez62@post.example,ROCIO SANCHEZ MUNOZ,Madrid,31/07/2024,Rodilleras,protecciones,24.00,true
+WEB-10226,pablo.morales52@buzon.example,Pablo Morales Ruiz,Getafe,01/08/2024,Protector bucal,protecciones,9.90,false
+WEB-10227,jorge.vazquez90@buzon.example,JORGE VAZQUEZ NUNEZ,Madrid,01/08/2024,Judogi blanco,judogi,69.90,false
+WEB-10228,,  Noelia  Suárez  Rodríguez ,Madrid,06/08/2024,Chanclas de tatami,textil,14.90,false
+WEB-10229,sergio.alonso39@oficina.example,Sergio Alonso Rodríguez,Madrid,12/08/2024,Chanclas de tatami,textil,14.90,true
+WEB-10230,Raquel.navarro10@correo.example  ,RAQUEL NAVARRO MARTÍNEZ,Madrid,17/08/2024,Judogi blanco,judogi,69.90,true
+WEB-10231,Sergio.alonso39@oficina.example  ,SERGIO ALONSO RODRÍGUEZ,Madrid,27/08/2024,Rodilleras,protecciones,24.00,true
+WEB-10232,julia.alvarez@correo.example,Julia Álvarez Vázquez,Boadilla del Monte,02/09/2024,Protector bucal,protecciones,9.90,true
+WEB-10233,VICTOR.MOLINA68@EMPRESA.EXAMPLE,VICTOR MOLINA ORTEGA,Madrid,07/09/2024,Judogi azul competición,judogi,119.00,true
+WEB-10234,sara.ramirez23@buzon.example,Sara Ramírez Lozano,Majadahonda,08/09/2024,Bolsa Kaizen,bolsa,34.90,false
+WEB-10235,sara.diaz19@mail.example,Sara Díaz Sánchez,Madrid,18/09/2024,Camiseta Kaizen,textil,19.90,false
+WEB-10236,rocio.sanchez62@post.example,Rocío Sánchez Muñoz,Madrid,19/09/2024,Judogi azul competición,judogi,119.00,true
+WEB-10237,raquel.serrano13@correo.example,Raquel Serrano Sánchez,Boadilla del Monte,19/09/2024,Judogi azul competición,judogi,119.00,false
+WEB-10238,paula.alonso@mail.example,Paula Alonso Gutiérrez,Getafe,28/09/2024,Camiseta Kaizen,textil,19.90,false
+WEB-10239,elena.santos17@correo.example,Elena Santos Domínguez,Madrid,04/10/2024,Camiseta Kaizen,textil,19.90,false
+WEB-10240,Victor.molina68@empresa.example ,VÍCTOR MOLINA ORTEGA,Madrid,09/10/2024,Cinturón,cinturon,12.50,false
+WEB-10241,marcos.guerrero26@post.example,Marcos Guerrero Hernández,Aravaca,23/10/2024,Chanclas de tatami,textil,14.90,false
+WEB-10242,gonzalo.ramos15@mail.example,gonzalo ramos cortes,Las Rozas,27/10/2024,Cinturón,cinturon,12.50,true
+WEB-10243,jorge.delgado@correo.example,Jorge Delgado Muñoz,Las Rozas,10/11/2024,Chanclas de tatami,textil,14.90,true
+WEB-10244,Rocio.sanchez62@post.example  ,rocio sanchez munoz,Madrid,17/11/2024,Judogi blanco,judogi,69.90,true
+WEB-10245,victor.molina68@empresa.example,Víctor Molina Ortega,Madrid,30/11/2024,Bolsa Kaizen,bolsa,34.90,false
+WEB-10246,tomas.garrido@correo.example,Tomás Garrido Ortega,Alcorcón,02/12/2024,Cinturón,cinturon,12.50,false
+WEB-10247,noelia.castillo@post.example,Noelia Castillo Lozano,Alcorcón,04/12/2024,Cinturón,cinturon,12.50,false
+WEB-10248,lucia.blanco71@mail.example,Lucía Blanco Molina,Pozuelo de Alarcón,09/12/2024,Chanclas de tatami,textil,14.90,false
+WEB-10249,nuria.torres45@correo.example,Nuria Torres González,Madrid,10/12/2024,Bolsa Kaizen,bolsa,34.90,false
+WEB-10250,samuel.garrido32@oficina.example,Samuel Garrido Delgado,Madrid,11/12/2024,Rodilleras,protecciones,24.00,true
+WEB-10251,,andrea alvarez ortega,Madrid,19/12/2024,Camiseta Kaizen,textil,19.90,false
+WEB-10252,jaime.ramirez12@mail.example,  Jaime  Ramírez  Domínguez ,Getafe,25/12/2024,Chanclas de tatami,textil,14.90,false
+WEB-10253,diego.alonso@buzon.example,Diego Alonso Rubio,Majadahonda,31/12/2024,Chanclas de tatami,textil,14.90,true
+WEB-10254,diego.navarro@mail.example,Diego Navarro,Majadahonda,03/01/2025,Judogi azul competición,judogi,119.00,true
+WEB-10255,claudia.blanco@correo.example,Claudia Blanco Marín,Madrid,06/01/2025,Judogi blanco,judogi,69.90,true
+WEB-10256,Raquel.garrido94@post.example  ,RAQUEL GARRIDO GARCIA,Madrid,10/01/2025,Judogi azul competición,judogi,119.00,false
+WEB-10257,SILVIA.ALONSO@CORREO.EXAMPLE  ,SILVIA ALONSO GIL,Madrid,16/01/2025,Bolsa Kaizen,bolsa,34.90,false
+WEB-10258,Marcos.guerrero26@post.example,marcos guerrero hernandez,Aravaca,16/01/2025,Judogi blanco,judogi,69.90,true
+WEB-10259,nicolas.ramirez15@mail.example,Nicolás Ramírez,Madrid,20/01/2025,Camiseta Kaizen,textil,19.90,false
+WEB-10260,claudia.castillo@buzon.example,Claudia Castillo,Madrid,06/02/2025,Protector bucal,protecciones,9.90,true
+WEB-10261,,Claudia Torres,Aravaca,06/02/2025,Judogi azul competición,judogi,119.00,true
+WEB-10262,ines.nunez@correo.example,INÉS NÚÑEZ,Aravaca,06/02/2025,Judogi azul competición,judogi,119.00,false
+WEB-10263,ivan.marin30@mail.example,Iván Marín Domínguez,Madrid,12/02/2025,Cinturón,cinturon,12.50,false
+WEB-10264,silvia.marin@buzon.example,SILVIA MARIN SANTOS,Madrid,15/02/2025,Camiseta Kaizen,textil,19.90,false
+WEB-10265,Patricia.gonzalez29@buzon.example ,patricia gonzalez rubio,Majadahonda,22/02/2025,Rodilleras,protecciones,24.00,false
+WEB-10266,Maria.iglesias@buzon.example  ,  María  Iglesias  Blanco ,Madrid,24/02/2025,Judogi blanco,judogi,69.90,false
+WEB-10267,laura.navarro43@correo.example,Laura Navarro Ramos,Madrid,02/03/2025,Judogi blanco,judogi,69.90,false
+WEB-10268,marcos.martinez78@correo.example,Marcos Martínez Domínguez,Las Rozas,06/03/2025,Bolsa Kaizen,bolsa,34.90,false
+WEB-10269,claudia.blanco@correo.example,Claudia Blanco Marín,Madrid,10/03/2025,Protector bucal,protecciones,9.90,true
+WEB-10270,alvaro.ramirez@buzon.example,Álvaro Ramírez Díaz,Getafe,12/03/2025,Cinturón,cinturon,12.50,true
+WEB-10271,julia.gutierrez@mail.example,Julia Gutiérrez Navarro,Madrid,13/03/2025,Bolsa Kaizen,bolsa,34.90,false
+WEB-10272,hector.delgado45@post.example,HECTOR DELGADO MARTIN,Majadahonda,19/03/2025,Rodilleras,protecciones,24.00,false
+WEB-10273,david.lopez@oficina.example,David López Gutiérrez,Majadahonda,20/03/2025,Protector bucal,protecciones,9.90,true
+WEB-10274,tomas.ortega@post.example,Tomás Ortega Martínez,Pozuelo de Alarcón,20/03/2025,Chanclas de tatami,textil,14.90,true
+WEB-10275,Rocio.gil9@mail.example ,  Rocío  Gil  Gómez ,Alcorcón,21/03/2025,Chanclas de tatami,textil,14.90,true
+WEB-10276,CLAUDIA.CASTILLO@BUZON.EXAMPLE ,CLAUDIA CASTILLO LÓPEZ,Madrid,01/04/2025,Protector bucal,protecciones,9.90,true
+WEB-10277,claudia.lozano@buzon.example,Claudia Lozano Garrido,Boadilla del Monte,01/04/2025,Bolsa Kaizen,bolsa,34.90,true
+WEB-10278,nicolas.ramirez15@mail.example,Nicolás Ramírez García,Madrid,02/04/2025,Chanclas de tatami,textil,14.90,true
+WEB-10279,nuria.torres45@correo.example,Nuria Torres González,Madrid,03/04/2025,Camiseta Kaizen,textil,19.90,false
+WEB-10280,diego.alonso@buzon.example,DIEGO ALONSO RUBIO,Majadahonda,06/04/2025,Judogi azul competición,judogi,119.00,false
+WEB-10281,andrea.castillo19@correo.example,Andrea Castillo González,Aravaca,20/04/2025,Judogi azul competición,judogi,119.00,true
+WEB-10282,jaime.sanchez@empresa.example,Jaime Sánchez Delgado,Madrid,24/04/2025,Cinturón,cinturon,12.50,false
+WEB-10283,marcos.martinez53@buzon.example,Marcos Martínez Ramos,Aravaca,26/04/2025,Judogi azul competición,judogi,119.00,true
+WEB-10284,javier.suarez@post.example,Javier Suárez Moreno,Boadilla del Monte,27/04/2025,Judogi blanco,judogi,69.90,false
+WEB-10285,paula.alonso@mail.example,Paula Alonso Gutiérrez,Getafe,28/04/2025,Cinturón,cinturon,12.50,false
+WEB-10286,claudia.ruiz77@correo.example,Claudia Ruiz García,Madrid,30/04/2025,Judogi blanco,judogi,69.90,true
+WEB-10287,elena.marin90@correo.example,Elena Marín Pérez,Madrid,01/05/2025,Bolsa Kaizen,bolsa,34.90,true
+WEB-10288,lucia.blanco71@mail.example,Lucía Blanco Molina,Pozuelo de Alarcón,01/05/2025,Protector bucal,protecciones,9.90,false
+WEB-10289,claudia.ramirez95@post.example,Claudia Ramírez García,Alcorcón,03/05/2025,Chanclas de tatami,textil,14.90,true
+WEB-10290,patricia.jimenez25@mail.example,PATRICIA JIMENEZ CASTRO,Majadahonda,06/05/2025,Protector bucal,protecciones,9.90,true
+WEB-10291,mario.suarez79@post.example,Mario Suárez Hernández,Pozuelo de Alarcón,13/05/2025,Cinturón,cinturon,12.50,true
+WEB-10292,noelia.castillo@post.example,Noelia Castillo Lozano,Alcorcón,15/05/2025,Camiseta Kaizen,textil,19.90,true
+WEB-10293,noelia.castillo@post.example,Noelia Castillo Lozano,Alcorcón,18/05/2025,Protector bucal,protecciones,9.90,false
+WEB-10294,marta.munoz@correo.example,Marta Muñoz Hernández,Madrid,21/05/2025,Bolsa Kaizen,bolsa,34.90,false
+WEB-10295,raquel.garrido94@post.example,Raquel Garrido García,Madrid,23/05/2025,Bolsa Kaizen,bolsa,34.90,true
+WEB-10296,ruben.morales@mail.example,Rubén Morales Pérez,Aravaca,29/05/2025,Camiseta Kaizen,textil,19.90,false
+WEB-10297,Beatriz.castillo47@post.example,  Beatriz  Castillo  Gil ,Boadilla del Monte,03/06/2025,Cinturón,cinturon,12.50,false
+WEB-10298,alejandro.gutierrez@oficina.example,ALEJANDRO GUTIERREZ DIAZ,Las Rozas,10/06/2025,Judogi blanco,judogi,69.90,true
+WEB-10299,Paula.alonso@mail.example ,  Paula  Alonso  Gutiérrez ,Getafe,16/06/2025,Judogi azul competición,judogi,119.00,true
+WEB-10300,tomas.ortega@post.example,Tomás Ortega Martínez,Pozuelo de Alarcón,18/06/2025,Protector bucal,protecciones,9.90,false
+WEB-10301,elena.marin90@correo.example,Elena Marín,Madrid,20/06/2025,Judogi azul competición,judogi,119.00,true
+WEB-10302,marcos.martinez53@buzon.example,Marcos Martínez Ramos,Aravaca,25/06/2025,Camiseta Kaizen,textil,19.90,false
+WEB-10303,paula.alonso@mail.example,Paula Alonso Gutiérrez,Getafe,28/06/2025,Rodilleras,protecciones,24.00,true
+WEB-10304,ivan.delgado88@correo.example,IVÁN DELGADO IGLESIAS,Madrid,28/06/2025,Rodilleras,protecciones,24.00,false
+WEB-10305,julia.martin59@mail.example,Julia Martín Garrido,Madrid,02/07/2025,Judogi azul competición,judogi,119.00,false
+WEB-10306,alejandro.gutierrez@oficina.example,Alejandro Gutiérrez Díaz,Las Rozas,06/07/2025,Bolsa Kaizen,bolsa,34.90,false
+WEB-10307,Beatriz.dominguez@post.example ,BEATRIZ DOMINGUEZ SANZ,Pozuelo de Alarcón,09/07/2025,Chanclas de tatami,textil,14.90,false
+WEB-10308,raul.santos33@post.example,Raúl Santos Iglesias,Madrid,10/07/2025,Judogi blanco,judogi,69.90,true
+WEB-10309,claudia.ruiz52@correo.example,Claudia Ruiz Hernández,Getafe,12/07/2025,Camiseta Kaizen,textil,19.90,false
+WEB-10310,raquel.garrido94@post.example,Raquel Garrido García,Madrid,23/07/2025,Protector bucal,protecciones,9.90,true
+WEB-10311,marcos.iglesias42@buzon.example,Marcos Iglesias,Madrid,25/07/2025,Judogi blanco,judogi,69.90,false
+WEB-10312,marcos.fernandez@correo.example,Marcos Fernández Iglesias,Madrid,26/07/2025,Judogi blanco,judogi,69.90,false
+WEB-10313,raul.ortega57@post.example,Raúl Ortega Alonso,Madrid,31/07/2025,Judogi blanco,judogi,69.90,true
+WEB-10314,victor.gutierrez79@mail.example,Víctor Gutiérrez Iglesias,Majadahonda,06/08/2025,Camiseta Kaizen,textil,19.90,true
+WEB-10315,andres.molina55@post.example,Andrés Molina Gutiérrez,Madrid,07/08/2025,Protector bucal,protecciones,9.90,true
+WEB-10316,marcos.martinez78@correo.example,Marcos Martínez Domínguez,Las Rozas,07/08/2025,Chanclas de tatami,textil,14.90,true
+WEB-10317,,  Irene  Suárez  Díaz ,Madrid,14/08/2025,Judogi azul competición,judogi,119.00,false
+WEB-10318,andrea.munoz@post.example,Andrea Muñoz Delgado,Madrid,29/08/2025,Judogi blanco,judogi,69.90,true
+WEB-10319,noelia.suarez25@buzon.example,Noelia Suárez Rodríguez,Madrid,30/08/2025,Judogi blanco,judogi,69.90,false
+WEB-10320,noelia.martin@correo.example,Noelia Martín Castro,Madrid,06/09/2025,Bolsa Kaizen,bolsa,34.90,true
+WEB-10321,claudia.ruiz52@correo.example,Claudia Ruiz Hernández,Getafe,07/09/2025,Cinturón,cinturon,12.50,false
+WEB-10322,ruben.morales@mail.example,Rubén Morales Pérez,Aravaca,13/09/2025,Judogi azul competición,judogi,119.00,false
+WEB-10323,alvaro.morales@consultora.example,Álvaro Morales Torres,Madrid,15/09/2025,Protector bucal,protecciones,9.90,false
+WEB-10324,victor.diaz7@correo.example,Víctor Díaz Alonso,Las Rozas,18/09/2025,Cinturón,cinturon,12.50,false
+WEB-10325,samuel.dominguez80@correo.example,Samuel Domínguez Medina,Pozuelo de Alarcón,19/09/2025,Rodilleras,protecciones,24.00,false
+WEB-10326,Javier.suarez@post.example,JAVIER SUAREZ MORENO,Boadilla del Monte,19/09/2025,Camiseta Kaizen,textil,19.90,true
+WEB-10327,marta.navarro33@buzon.example,Marta Navarro Molina,Las Rozas,28/09/2025,Judogi azul competición,judogi,119.00,true
+WEB-10328,gonzalo.lozano24@correo.example,GONZALO LOZANO RUBIO,Madrid,01/10/2025,Judogi blanco,judogi,69.90,true
+WEB-10329,julia.alvarez@correo.example,Julia Álvarez Vázquez,Boadilla del Monte,06/10/2025,Protector bucal,protecciones,9.90,true
+WEB-10330,samuel.dominguez80@correo.example,Samuel Domínguez Medina,Pozuelo de Alarcón,06/10/2025,Judogi blanco,judogi,69.90,true
+WEB-10331,,Lucía Garrido Ramos,Madrid,07/10/2025,Bolsa Kaizen,bolsa,34.90,false
+WEB-10332,gonzalo.lozano24@correo.example,Gonzalo Lozano Rubio,Madrid,09/10/2025,Chanclas de tatami,textil,14.90,true
+WEB-10333,Marcos.navarro95@post.example  ,MARCOS NAVARRO RUIZ,Madrid,11/10/2025,Judogi azul competición,judogi,119.00,false
+WEB-10334,victor.sanz55@buzon.example,Víctor Sanz Moreno,Majadahonda,15/10/2025,Judogi azul competición,judogi,119.00,false
+WEB-10335,sara.perez66@consultora.example,Sara Pérez Gutiérrez,Madrid,18/10/2025,Cinturón,cinturon,12.50,true
+WEB-10336,hector.iglesias53@buzon.example,Héctor Iglesias González,Boadilla del Monte,31/10/2025,Protector bucal,protecciones,9.90,true
+WEB-10337,marcos.iglesias42@buzon.example,Marcos Iglesias Domínguez,Madrid,01/11/2025,Chanclas de tatami,textil,14.90,true
+WEB-10338,TOMAS.NAVARRO60@BUZON.EXAMPLE ,tomas navarro fernandez,Boadilla del Monte,04/11/2025,Judogi azul competición,judogi,119.00,false
+WEB-10339,claudia.ramos97@buzon.example,Claudia Ramos Romero,Madrid,09/11/2025,Cinturón,cinturon,12.50,false
+WEB-10340,julia.serrano41@correo.example,Julia Serrano Muñoz,Madrid,10/11/2025,Bolsa Kaizen,bolsa,34.90,false
+WEB-10341,claudia.torres87@mail.example,Claudia Torres,Aravaca,10/11/2025,Camiseta Kaizen,textil,19.90,false
+WEB-10342,javier.suarez@post.example,Javier Suárez Moreno,Boadilla del Monte,10/11/2025,Judogi blanco,judogi,69.90,true
+WEB-10343,andrea.munoz@post.example,Andrea Muñoz,Madrid,15/11/2025,Protector bucal,protecciones,9.90,true
+WEB-10344,patricia.jimenez25@mail.example,Patricia Jiménez Castro,Majadahonda,16/11/2025,Judogi blanco,judogi,69.90,false
+WEB-10345,silvia.vazquez87@buzon.example,Silvia Vázquez Moreno,Madrid,17/11/2025,Chanclas de tatami,textil,14.90,false
+WEB-10346,cristina.navarro10@mail.example,Cristina Navarro Gil,Madrid,23/11/2025,Judogi blanco,judogi,69.90,false
+WEB-10347,marcos.guerrero26@post.example,Marcos Guerrero Hernández,Aravaca,28/11/2025,Cinturón,cinturon,12.50,false
+WEB-10348,silvia.vazquez87@buzon.example,Silvia Vázquez Moreno,Madrid,01/12/2025,Camiseta Kaizen,textil,19.90,false
+WEB-10349,claudia.hernandez@post.example,Claudia Ruiz Hernández,Getafe,05/12/2025,Camiseta Kaizen,textil,19.90,false
+WEB-10350,JULIA.SERRANO41@CORREO.EXAMPLE ,JULIA SERRANO MUNOZ,Madrid,07/12/2025,Protector bucal,protecciones,9.90,true
+WEB-10351,marcos.navarro95@post.example,Marcos Navarro,Madrid,15/12/2025,Bolsa Kaizen,bolsa,34.90,false
+WEB-10352,ruben.morales@mail.example,Rubén Morales Pérez,Aravaca,21/12/2025,Judogi blanco,judogi,69.90,false
+WEB-10353,diego.serrano7@mail.example,DIEGO SERRANO RUIZ,Alcorcón,14/01/2026,Judogi azul competición,judogi,119.00,false
+WEB-10354,RAUL.MOLINA@CORREO.EXAMPLE  ,RAÚL MOLINA GÓMEZ,Madrid,23/01/2026,Judogi blanco,judogi,69.90,true
+WEB-10355,sara.diaz19@mail.example,Sara Díaz Sánchez,Madrid,23/01/2026,Bolsa Kaizen,bolsa,34.90,true
+WEB-10356,victor.molina68@empresa.example,Víctor Molina Ortega,Madrid,26/01/2026,Camiseta Kaizen,textil,19.90,true
+WEB-10357,hugo.gomez@correo.example,Hugo Gómez Cortés,Aravaca,30/01/2026,Camiseta Kaizen,textil,19.90,false
+WEB-10358,sergio.alonso39@oficina.example,Sergio Alonso Rodríguez,Madrid,06/02/2026,Judogi blanco,judogi,69.90,false
+WEB-10359,CLAUDIA.LOPEZ43@BUZON.EXAMPLE,CLAUDIA CASTILLO,Madrid,07/02/2026,Judogi blanco,judogi,69.90,false
+WEB-10360,claudia.lopez43@buzon.example,Claudia Castillo López,Madrid,09/02/2026,Protector bucal,protecciones,9.90,true
+WEB-10361,david.martin@mail.example,David Martín Fernández,Madrid,10/02/2026,Judogi blanco,judogi,69.90,true
+WEB-10362,nicolas.ramirez15@mail.example,Nicolás Ramírez García,Madrid,11/02/2026,Protector bucal,protecciones,9.90,false
+WEB-10363,julia.alvarez@correo.example,Julia Álvarez Vázquez,Boadilla del Monte,13/02/2026,Bolsa Kaizen,bolsa,34.90,true
+WEB-10364,Beatriz.nunez32@post.example ,BEATRIZ NÚÑEZ MUÑOZ,Madrid,26/02/2026,Bolsa Kaizen,bolsa,34.90,false
+WEB-10365,gonzalo.lozano24@correo.example,Gonzalo Lozano Rubio,Madrid,01/03/2026,Rodilleras,protecciones,24.00,true
+WEB-10366,gonzalo.lozano24@correo.example,Gonzalo Lozano Rubio,Madrid,01/03/2026,Camiseta Kaizen,textil,19.90,true
+WEB-10367,CLAUDIA.DELGADO84@BUZON.EXAMPLE ,CLAUDIA DELGADO RUBIO,Madrid,02/03/2026,Protector bucal,protecciones,9.90,false
+WEB-10368,,Samuel Domínguez Medina,Pozuelo de Alarcón,04/03/2026,Judogi azul competición,judogi,119.00,false
+WEB-10369,andres.medina@post.example,Andrés Medina Martín,Madrid,05/03/2026,Judogi blanco,judogi,69.90,false
+WEB-10370,Hector.delgado45@post.example,HECTOR DELGADO MARTIN,Majadahonda,06/03/2026,Bolsa Kaizen,bolsa,34.90,false
+WEB-10371,alvaro.fernandez@mail.example,Álvaro Fernández García,Getafe,09/03/2026,Judogi azul competición,judogi,119.00,false
+WEB-10372,diego.molina27@oficina.example,Diego Molina Rubio,Madrid,10/03/2026,Bolsa Kaizen,bolsa,34.90,false
+WEB-10373,carmen.garcia79@mail.example,Carmen García Fernández,Madrid,11/03/2026,Rodilleras,protecciones,24.00,false
+WEB-10374,gonzalo.ramirez@buzon.example,  Gonzalo  Ramírez  Díaz ,Getafe,13/03/2026,Bolsa Kaizen,bolsa,34.90,false
+WEB-10375,sara.diaz19@mail.example,Sara Díaz Sánchez,Madrid,13/03/2026,Judogi azul competición,judogi,119.00,true
+WEB-10376,DIEGO.RAMOS@CORREO.EXAMPLE ,DIEGO RAMOS RUBIO,Madrid,21/03/2026,Cinturón,cinturon,12.50,false
+WEB-10377,Alvaro.morales@consultora.example  ,ÁLVARO MORALES TORRES,Madrid,26/03/2026,Bolsa Kaizen,bolsa,34.90,true
+WEB-10378,Ivan.dominguez15@buzon.example  ,IVAN DOMINGUEZ NUNEZ,Aravaca,28/03/2026,Bolsa Kaizen,bolsa,34.90,true
+WEB-10379,beatriz.nunez32@post.example,Beatriz Núñez Muñoz,Madrid,29/03/2026,Protector bucal,protecciones,9.90,false
+WEB-10380,nuria.blanco29@post.example,Nuria Blanco Martínez,Aravaca,30/03/2026,Bolsa Kaizen,bolsa,34.90,false
+WEB-10381,ines.lozano@mail.example,Inés Lozano Jiménez,Aravaca,03/04/2026,Bolsa Kaizen,bolsa,34.90,false
+WEB-10382,elena.martinez23@empresa.example,Elena Martínez Romero,Las Rozas,05/04/2026,Protector bucal,protecciones,9.90,true
+WEB-10383,elena.martinez23@empresa.example,Elena Martínez Romero,Las Rozas,05/04/2026,Camiseta Kaizen,textil,19.90,true
+WEB-10384,julia.alvarez@correo.example,Julia Álvarez Vázquez,Boadilla del Monte,08/04/2026,Cinturón,cinturon,12.50,false
+WEB-10385,carmen.suarez@mail.example,  Carmen  Suárez  Ortega ,Madrid,08/04/2026,Bolsa Kaizen,bolsa,34.90,false
+WEB-10386,sergio.alonso39@oficina.example,Sergio Alonso Rodríguez,Madrid,16/04/2026,Judogi azul competición,judogi,119.00,false
+WEB-10387,maria.iglesias45@mail.example,  María  Iglesias  Lozano ,Madrid,16/04/2026,Chanclas de tatami,textil,14.90,false
+WEB-10388,ines.lozano@mail.example,Inés Lozano Jiménez,Aravaca,04/05/2026,Chanclas de tatami,textil,14.90,false
+WEB-10389,mario.morales74@mail.example,MARIO MORALES MEDINA,Madrid,08/05/2026,Bolsa Kaizen,bolsa,34.90,false
+WEB-10390,julia.gutierrez@mail.example,Julia Gutiérrez Navarro,Madrid,11/05/2026,Chanclas de tatami,textil,14.90,true
+WEB-10391,alejandro.rodriguez@correo.example,Alejandro Rodríguez Guerrero,Madrid,12/05/2026,Camiseta Kaizen,textil,19.90,false
+WEB-10392,mario.morales74@mail.example,Mario Morales Medina,Madrid,15/05/2026,Camiseta Kaizen,textil,19.90,false
+WEB-10393,noelia.martin55@correo.example,noelia martin santos,Las Rozas,18/05/2026,Chanclas de tatami,textil,14.90,false
+WEB-10394,marcos.martinez53@buzon.example,MARCOS MARTINEZ RAMOS,Aravaca,19/05/2026,Rodilleras,protecciones,24.00,true
+WEB-10395,alejandro.rodriguez@correo.example,Alejandro Rodríguez Guerrero,Madrid,25/05/2026,Chanclas de tatami,textil,14.90,false
+WEB-10396,raul.ortega57@post.example,Raúl Ortega,Madrid,28/05/2026,Camiseta Kaizen,textil,19.90,false
+WEB-10397,Nicolas.blanco@mail.example,  Nicolás  Blanco  Muñoz ,Alcorcón,29/05/2026,Judogi azul competición,judogi,119.00,false
+WEB-10398,alejandro.gutierrez@oficina.example,Alejandro Gutiérrez Díaz,Las Rozas,01/06/2026,Judogi azul competición,judogi,119.00,false
+WEB-10399,victor.romero@post.example,Víctor Romero Martínez,Aravaca,07/06/2026,Camiseta Kaizen,textil,19.90,false
+WEB-10400,mario.morales74@mail.example,Mario Morales Medina,Madrid,13/06/2026,Judogi blanco,judogi,69.90,true
+WEB-10401,elena.marin90@correo.example,Elena Marín Pérez,Madrid,15/06/2026,Chanclas de tatami,textil,14.90,false
+WEB-10402,hugo.suarez25@buzon.example,Hugo Suárez Jiménez,Madrid,18/06/2026,Judogi azul competición,judogi,119.00,true
+WEB-10403,Julia.gutierrez@mail.example  ,JULIA GUTIERREZ NAVARRO,Madrid,19/06/2026,Judogi azul competición,judogi,119.00,true
+WEB-10404,irene.diaz88@buzon.example,Irene Díaz Sánchez,Madrid,20/06/2026,Cinturón,cinturon,12.50,false
+WEB-10405,sara.ramirez23@buzon.example,SARA RAMIREZ LOZANO,Majadahonda,21/06/2026,Cinturón,cinturon,12.50,false
+WEB-10406,Carmen.sanchez51@post.example  ,  Carmen  Sánchez ,Madrid,23/06/2026,Judogi azul competición,judogi,119.00,false
+WEB-10407,hugo.gomez@correo.example,Hugo Gómez,Aravaca,24/06/2026,Judogi blanco,judogi,69.90,false
+WEB-10408,carmen.sanchez51@post.example,Carmen Sánchez Castro,Madrid,28/06/2026,Protector bucal,protecciones,9.90,false
+WEB-10409,IVAN.DOMINGUEZ15@BUZON.EXAMPLE ,IVAN DOMINGUEZ NUNEZ,Aravaca,28/06/2026,Camiseta Kaizen,textil,19.90,true
+WEB-10410,carmen.sanchez51@post.example,Carmen Sánchez,Madrid,01/07/2026,Rodilleras,protecciones,24.00,true
+WEB-10411,marcos.molina43@post.example,  Marcos  Molina  López ,Majadahonda,01/07/2026,Judogi blanco,judogi,69.90,true
+WEB-10412,hugo.gomez@correo.example,Hugo Gómez,Aravaca,02/07/2026,Protector bucal,protecciones,9.90,true
+WEB-10413,ALEJANDRO.RODRIGUEZ@CORREO.EXAMPLE,ALEJANDRO RODRÍGUEZ GUERRERO,Madrid,03/07/2026,Protector bucal,protecciones,9.90,true
+WEB-10414,ivan.dominguez15@buzon.example,Iván Domínguez,Aravaca,04/07/2026,Judogi blanco,judogi,69.90,true
+WEB-10415,Nuria.torres45@correo.example ,NURIA TORRES GONZALEZ,Madrid,04/07/2026,Judogi azul competición,judogi,119.00,true
+WEB-10416,Alvaro.morales@consultora.example,ÁLVARO MORALES TORRES,Madrid,07/07/2026,Cinturón,cinturon,12.50,false
+WEB-10417,ines.navarro@mail.example,Inés Núñez Navarro,Aravaca,09/07/2026,Chanclas de tatami,textil,14.90,true
+WEB-10418,maria.iglesias45@mail.example,María Iglesias Lozano,Madrid,10/07/2026,Chanclas de tatami,textil,14.90,false
+WEB-10419,irene.iglesias62@buzon.example,Irene Iglesias Morales,Alcorcón,13/07/2026,Cinturón,cinturon,12.50,true
+WEB-10420,elena.martinez23@empresa.example,Elena Martínez Romero,Las Rozas,16/07/2026,Chanclas de tatami,textil,14.90,true
+WEB-10421,jaime.rodriguez@mail.example,Jaime Rodríguez Díaz,Pozuelo de Alarcón,16/07/2026,Judogi blanco,judogi,69.90,false
+WEB-10422,CLAUDIA.BLANCO@POST.EXAMPLE ,  Claudia  Blanco  Núñez ,Majadahonda,17/07/2026,Judogi azul competición,judogi,119.00,false
+WEB-10423,marcos.vazquez21@post.example,Marcos Vázquez Blanco,Las Rozas,20/07/2026,Protector bucal,protecciones,9.90,false
+WEB-10424,diego.ramos@correo.example,Diego Ramos Rubio,Madrid,29/07/2026,Cinturón,cinturon,12.50,false
+WEB-10425,marcos.fernandez@correo.example,Marcos Fernández Iglesias,Madrid,06/08/2026,Judogi azul competición,judogi,119.00,true
+WEB-10426,noelia.castillo@post.example,Noelia Castillo Lozano,Alcorcón,07/08/2026,Bolsa Kaizen,bolsa,34.90,false
+WEB-10427,marcos.vazquez21@post.example,MARCOS VÁZQUEZ BLANCO,Las Rozas,08/08/2026,Camiseta Kaizen,textil,19.90,false
+WEB-10428,nuria.morales@buzon.example,Nuria Morales Santos,Pozuelo de Alarcón,10/08/2026,Judogi blanco,judogi,69.90,false
+WEB-10429,Andrea.fernandez19@mail.example ,ANDREA FERNÁNDEZ MEDINA,Madrid,13/08/2026,Judogi blanco,judogi,69.90,true
+WEB-10430,carmen.sanchez51@post.example,Carmen Sánchez,Madrid,14/08/2026,Judogi azul competición,judogi,119.00,false
+WEB-10431,Patricia.jimenez25@mail.example,  Patricia  Jiménez  Castro ,Majadahonda,18/08/2026,Judogi azul competición,judogi,119.00,true
+WEB-10432,Ana.vazquez79@correo.example,ana vazquez,Madrid,19/08/2026,Camiseta Kaizen,textil,19.90,false
+WEB-10433,diego.molina27@oficina.example,diego molina rubio,Madrid,31/08/2026,Bolsa Kaizen,bolsa,34.90,true
+WEB-10433,diego.molina27@oficina.example,diego molina rubio,Madrid,31/08/2026,Bolsa Kaizen,bolsa,34.90,true
+WEB-10434,nuria.morales@buzon.example,NURIA MORALES SANTOS,Pozuelo de Alarcón,05/09/2026,Cinturón,cinturon,12.50,true
+WEB-10435,lucia.blanco71@mail.example,Lucía Blanco Molina,Pozuelo de Alarcón,05/09/2026,Cinturón,cinturon,12.50,true
+WEB-10436,elena.martinez23@empresa.example,Elena Martínez Romero,Las Rozas,11/09/2026,Chanclas de tatami,textil,14.90,false
+WEB-10437,alejandro.jimenez@mail.example,Alejandro Jiménez Ramos,Las Rozas,18/09/2026,Cinturón,cinturon,12.50,false
+WEB-10438,Nuria.blanco29@post.example  ,NURIA BLANCO MARTINEZ,Aravaca,19/09/2026,Protector bucal,protecciones,9.90,true
+WEB-10439,nuria.morales@buzon.example,Nuria Morales,Pozuelo de Alarcón,19/09/2026,Protector bucal,protecciones,9.90,false
+WEB-10440,alejandro.jimenez@mail.example,Alejandro Jiménez,Las Rozas,20/09/2026,Bolsa Kaizen,bolsa,34.90,true
+WEB-10441,marcos.vazquez21@post.example,Marcos Vázquez Blanco,Las Rozas,20/09/2026,Rodilleras,protecciones,24.00,true
+WEB-10442,Raul.ortega57@post.example,RAUL ORTEGA ALONSO,Madrid,21/09/2026,Chanclas de tatami,textil,14.90,true
+WEB-10443,ines.lozano@mail.example,Inés Lozano Jiménez,Aravaca,22/09/2026,Cinturón,cinturon,12.50,false
+WEB-10444,rocio.nunez60@correo.example,Rocío Núñez Torres,Getafe,01/10/2026,Cinturón,cinturon,12.50,true
+WEB-10445,lorena.fernandez50@correo.example,LORENA FERNANDEZ,Aravaca,06/10/2026,Cinturón,cinturon,12.50,true
+WEB-10446,Ana.castillo77@buzon.example ,ANA CASTILLO DOMÍNGUEZ,Madrid,11/10/2026,Judogi blanco,judogi,69.90,true
+WEB-10447,nuria.blanco29@post.example,NURIA BLANCO MARTÍNEZ,Aravaca,14/10/2026,Camiseta Kaizen,textil,19.90,true
+WEB-10448,HECTOR.DELGADO45@POST.EXAMPLE,HÉCTOR DELGADO MARTÍN,Majadahonda,17/10/2026,Cinturón,cinturon,12.50,false
+WEB-10449,rocio.sanchez62@post.example,Rocío Sánchez Muñoz,Madrid,19/10/2026,Camiseta Kaizen,textil,19.90,false
+WEB-10450,paula.garrido@post.example,Paula Garrido Sánchez,Boadilla del Monte,24/10/2026,Camiseta Kaizen,textil,19.90,false
+WEB-10451,Jorge.castro@mail.example  ,  Jorge  Castro  Moreno ,Las Rozas,25/10/2026,Camiseta Kaizen,textil,19.90,false
+WEB-10452,silvia.marin@buzon.example,Silvia Marín Santos,Madrid,25/10/2026,Judogi blanco,judogi,69.90,false
+WEB-10453,jorge.dominguez73@buzon.example,Jorge Domínguez Torres,Getafe,26/10/2026,Camiseta Kaizen,textil,19.90,true
+WEB-10454,alejandro.rodriguez@correo.example,Alejandro Rodríguez,Madrid,28/10/2026,Judogi blanco,judogi,69.90,true
+WEB-10455,Jorge.castro@mail.example ,JORGE CASTRO MORENO,Las Rozas,29/10/2026,Camiseta Kaizen,textil,19.90,false
+WEB-10456,alvaro.gonzalez93@buzon.example,Álvaro González Díaz,Madrid,31/10/2026,Protector bucal,protecciones,9.90,false
+WEB-10457,diego.alonso@buzon.example,Diego Alonso Rubio,Majadahonda,03/11/2026,Protector bucal,protecciones,9.90,false
+WEB-10458,alvaro.ortega@post.example,Álvaro Ortega Álvarez,Madrid,05/11/2026,Bolsa Kaizen,bolsa,34.90,true
+WEB-10459,Maria.diaz65@correo.example  ,MARIA DIAZ IGLESIAS,Madrid,06/11/2026,Judogi blanco,judogi,69.90,false
+WEB-10460,lorena.fernandez50@correo.example,Lorena Fernández Vázquez,Aravaca,07/11/2026,Cinturón,cinturon,12.50,true
+WEB-10461,nuria.blanco29@post.example,Nuria Blanco Martínez,Aravaca,09/11/2026,Chanclas de tatami,textil,14.90,true
+WEB-10462,lorena.hernandez@post.example,Lorena Hernández Ortega,Madrid,09/11/2026,Judogi blanco,judogi,69.90,true
+WEB-10463,maria.iglesias45@mail.example,María Iglesias Lozano,Madrid,10/11/2026,Chanclas de tatami,textil,14.90,false
+WEB-10464,lorena.fernandez50@correo.example,Lorena Fernández Vázquez,Aravaca,13/11/2026,Chanclas de tatami,textil,14.90,false
+WEB-10465,raul.lopez85@mail.example,Raúl López Cortés,Boadilla del Monte,13/11/2026,Judogi azul competición,judogi,119.00,false
+WEB-10466,sara.perez66@consultora.example,Sara Pérez Gutiérrez,Madrid,15/11/2026,Bolsa Kaizen,bolsa,34.90,true
+WEB-10467,JORGE.DOMINGUEZ73@BUZON.EXAMPLE  ,JORGE DOMINGUEZ TORRES,Getafe,15/11/2026,Judogi blanco,judogi,69.90,false
+WEB-10467,JORGE.DOMINGUEZ73@BUZON.EXAMPLE  ,JORGE DOMINGUEZ TORRES,Getafe,15/11/2026,Judogi blanco,judogi,69.90,false
+WEB-10468,lorena.rubio91@post.example,Lorena Rubio Sanz,Madrid,16/11/2026,Rodilleras,protecciones,24.00,true
+WEB-10469,samuel.dominguez80@correo.example,Samuel Domínguez Medina,Pozuelo de Alarcón,17/11/2026,Camiseta Kaizen,textil,19.90,true
+WEB-10470,alejandro.jimenez@mail.example,Alejandro Jiménez Ramos,Las Rozas,26/11/2026,Protector bucal,protecciones,9.90,true
+WEB-10471,raul.ortega57@post.example,Raúl Ortega Alonso,Madrid,26/11/2026,Cinturón,cinturon,12.50,true
+WEB-10472,lorena.fernandez@post.example,Lorena Fernández Medina,Madrid,28/11/2026,Protector bucal,protecciones,9.90,false
+WEB-10473,jorge.hernandez28@buzon.example,Jorge Hernández Guerrero,Boadilla del Monte,29/11/2026,Rodilleras,protecciones,24.00,true
+WEB-10473,jorge.hernandez28@buzon.example,Jorge Hernández Guerrero,Boadilla del Monte,29/11/2026,Rodilleras,protecciones,24.00,true
+WEB-10474,Hector.martin@correo.example  ,  Héctor  Martín  Álvarez ,Madrid,29/11/2026,Rodilleras,protecciones,24.00,true
+WEB-10475,cristina.navarro10@mail.example,Cristina Navarro Gil,Madrid,29/11/2026,Bolsa Kaizen,bolsa,34.90,false
+WEB-10476,ROCIO.GOMEZ61@POST.EXAMPLE,  Rocío  Gil  Gómez ,Alcorcón,01/12/2026,Camiseta Kaizen,textil,19.90,false
+WEB-10477,Nuria.morales@buzon.example  ,NURIA MORALES,Pozuelo de Alarcón,01/12/2026,Judogi azul competición,judogi,119.00,true
+WEB-10478,Carmen.delgado27@correo.example ,CARMEN DELGADO ORTEGA,Madrid,02/12/2026,Protector bucal,protecciones,9.90,true
+WEB-10479,JORGE.DOMINGUEZ73@BUZON.EXAMPLE ,jorge dominguez torres,Getafe,06/12/2026,Judogi blanco,judogi,69.90,false
+WEB-10480,rocio.cortes11@correo.example,Rocío Cortés Domínguez,Madrid,07/12/2026,Cinturón,cinturon,12.50,true
+WEB-10481,,Álvaro Ramírez Díaz,Getafe,07/12/2026,Cinturón,cinturon,12.50,false
+WEB-10482,alicia.martin42@buzon.example,Alicia Martín Lozano,Las Rozas,09/12/2026,Judogi blanco,judogi,69.90,false
+WEB-10483,maria.diaz65@correo.example,María Díaz Iglesias,Madrid,12/12/2026,Rodilleras,protecciones,24.00,true
+WEB-10484,Silvia.vazquez87@buzon.example ,  Silvia  Vázquez  Moreno ,Madrid,12/12/2026,Rodilleras,protecciones,24.00,false

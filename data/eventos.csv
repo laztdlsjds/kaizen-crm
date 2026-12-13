@@ -1,0 +1,340 @@
+inscripcion_id,nombre_completo,movil,localidad,evento,tipo,cinturon,fecha,precio,acepta_whatsapp
+EV-0001,claudia torres hernandez,622 42 46 69,Aravaca,Clase de prueba,clase_prueba,blanco,07/01/2024,0,S
+EV-0002,  David  López  Gutiérrez ,+34 756148822,Majadahonda,Clase de prueba,clase_prueba,blanco,08/01/2024,0,S
+EV-0003,CLAUDIA BLANCO MARIN,727952671,Madrid,Clase de prueba,clase_prueba,blanco,11/01/2024,0,S
+EV-0004,Daniel Molina,758295496,Madrid,Clase de prueba,clase_prueba,blanco,13/01/2024,0,N
+EV-0005,Andrés Martín Pérez,655852198,Madrid,Clase de prueba,clase_prueba,blanco,14/01/2024,0,S
+EV-0006,Jorge Ortiz Martín,792450547,Pozuelo de Alarcón,Clase de prueba,clase_prueba,blanco,21/01/2024,0,S
+EV-0007,Jorge Gómez,722609359,Pozuelo de Alarcón,Open de Madrid,campeonato,marrón,23/01/2024,25,S
+EV-0008,Daniel Domínguez Fernández,722272348,Alcorcón,Seminario de katame-waza,seminario,verde,23/01/2024,35,S
+EV-0009,Nuria Alonso,612757111,Madrid,Seminario de katame-waza,seminario,azul,25/01/2024,35,S
+EV-0010,Irene López González,664692978,Madrid,Clase de prueba,clase_prueba,blanco,26/01/2024,0,N
+EV-0011,Raquel Gutiérrez,699916925,Madrid,Clase de prueba,clase_prueba,blanco,29/01/2024,0,S
+EV-0012,Cristina García Sánchez,733649852,Madrid,Seminario de katame-waza,seminario,negro,29/01/2024,35,S
+EV-0013,LORENA MORENO LOZANO,653078697,Madrid,Liga interclubes,campeonato,marrón,01/02/2024,20,S
+EV-0013,LORENA MORENO LOZANO,653078697,Madrid,Liga interclubes,campeonato,marrón,01/02/2024,20,S
+EV-0014,Andrea Iglesias Gil,728470984,Alcorcón,Clase de prueba,clase_prueba,blanco,02/02/2024,0,S
+EV-0015,Cristina Guerrero Castillo,664731530,Madrid,Clase de prueba,clase_prueba,blanco,03/02/2024,0,S
+EV-0016,Irene Núñez Gutiérrez,665422522,Las Rozas,Clase de prueba,clase_prueba,blanco,11/02/2024,0,S
+EV-0017,Jaime Serrano Sánchez,728372239,Madrid,Clase de prueba,clase_prueba,blanco,12/02/2024,0,S
+EV-0018,Nicolás Lozano,646339709,Madrid,Liga interclubes,campeonato,marrón,13/02/2024,20,S
+EV-0019,Nicolás Medina Sánchez,705152505,Madrid,Clase de prueba,clase_prueba,blanco,20/02/2024,0,S
+EV-0020,NOELIA MARTIN CASTRO,+34 701646279,Madrid,Liga interclubes,campeonato,verde,22/02/2024,20,S
+EV-0021,Marcos Gil Ramos,692970635,Madrid,Clase de prueba,clase_prueba,blanco,24/02/2024,0,N
+EV-0022,Rubén Castro,671674530,Getafe,Clase de prueba,clase_prueba,blanco,24/02/2024,0,S
+EV-0023,Héctor Ortega,743630057,Madrid,Clase de prueba,clase_prueba,blanco,24/02/2024,0,N
+EV-0024,ROCIO SANCHEZ MUNOZ,+34 615137017,Madrid,Clase de prueba,clase_prueba,blanco,25/02/2024,0,N
+EV-0025,Héctor Rubio Morales,763015770,Boadilla del Monte,Clase de prueba,clase_prueba,blanco,02/03/2024,0,S
+EV-0026,Nicolás Castro Iglesias,607193354,Getafe,Clase de prueba,clase_prueba,blanco,07/03/2024,0,N
+EV-0027,Víctor Molina Ortega,636064133,Madrid,Clase de prueba,clase_prueba,blanco,08/03/2024,0,S
+EV-0028,Noelia Blanco Jiménez,669762045,Madrid,Clase de prueba,clase_prueba,blanco,14/03/2024,0,S
+EV-0029,Julia Cortés,662776874,Pozuelo de Alarcón,Clase de prueba,clase_prueba,blanco,17/03/2024,0,S
+EV-0030,Samuel Garrido Delgado,767210252,Madrid,Clase de prueba,clase_prueba,blanco,17/03/2024,0,S
+EV-0031,laura ortiz vazquez,74463261,Madrid,Clase de prueba,clase_prueba,blanco,05/04/2024,0,S
+EV-0032,Daniel Molina Muñoz,758295496,Madrid,Open de Madrid,campeonato,blanco,09/04/2024,25,N
+EV-0033,Noelia Castillo Lozano,600177805,Alcorcón,Clase de prueba,clase_prueba,blanco,16/04/2024,0,S
+EV-0034,Noelia Martín Castro,701646279,Madrid,Seminario de katame-waza,seminario,azul,03/05/2024,35,S
+EV-0035,ivan delgado,754433577,Madrid,Seminario de katame-waza,seminario,negro,03/05/2024,35,S
+EV-0036,OSCAR ORTIZ ROMERO,656129743,Getafe,Open de Madrid,campeonato,azul,10/05/2024,25,S
+EV-0037,Claudia Lozano Garrido,688418534,Boadilla del Monte,Clase de prueba,clase_prueba,blanco,12/05/2024,0,S
+EV-0038,CLAUDIA BLANCO,727-952-671,Madrid,Open de Madrid,campeonato,amarillo,13/05/2024,25,N
+EV-0039,Hugo Moreno,684522741,Madrid,Clase de prueba,clase_prueba,blanco,26/05/2024,0,N
+EV-0040,NOELIA MARTÍN CASTRO,701-646-279,Madrid,Seminario de defensa personal,seminario,naranja,31/05/2024,30,S
+EV-0041,Mario Blanco Morales,648481620,Madrid,Clase de prueba,clase_prueba,blanco,03/06/2024,0,S
+EV-0042,Andrés Núñez Ramírez,738937199,Madrid,Clase de prueba,clase_prueba,blanco,04/06/2024,0,S
+EV-0043,MARIA GARRIDO NUNEZ,+34 690493040,Boadilla del Monte,Seminario de katame-waza,seminario,naranja,08/06/2024,35,N
+EV-0044,Irene Castro,640725199,Boadilla del Monte,Clase de prueba,clase_prueba,blanco,08/06/2024,0,S
+EV-0045,Samuel Núñez,682510352,Getafe,Clase de prueba,clase_prueba,blanco,18/06/2024,0,S
+EV-0046,Raquel Navarro Martínez,665166152,Madrid,Clase de prueba,clase_prueba,blanco,20/06/2024,0,S
+EV-0047,IRENE DIAZ,0034753202697,Madrid,Liga interclubes,campeonato,naranja,24/06/2024,20,S
+EV-0048,hector navarro perez,708875722,Las Rozas,Clase de prueba,clase_prueba,blanco,10/07/2024,0,S
+EV-0049,Rubén Blanco Hernández,735471664,Madrid,Clase de prueba,clase_prueba,blanco,14/07/2024,0,S
+EV-0050,RAQUEL SERRANO,(+34) 712 194752,Boadilla del Monte,Clase de prueba,clase_prueba,blanco,08/08/2024,0,S
+EV-0051,claudia blanco marin,72795267,Madrid,Seminario de defensa personal,seminario,amarillo,09/08/2024,30,S
+EV-0052,RAQUEL RAMIREZ,(+34) 616 912256,Boadilla del Monte,Seminario de katame-waza,seminario,marrón,11/08/2024,35,N
+EV-0053,Álvaro Cortés Ramírez,683448042,Pozuelo de Alarcón,Clase de prueba,clase_prueba,blanco,23/08/2024,0,N
+EV-0054,Raquel Medina Alonso,785585713,Madrid,Clase de prueba,clase_prueba,blanco,24/08/2024,0,N
+EV-0055,VÍCTOR RUIZ SUÁREZ,731730927,Madrid,Seminario de katame-waza,seminario,naranja,24/08/2024,35,N
+EV-0056,Rocío Jiménez Cortés,671990001,Las Rozas,Clase de prueba,clase_prueba,blanco,25/08/2024,0,N
+EV-0057,Sara Vázquez Gómez,758875020,Madrid,Clase de prueba,clase_prueba,blanco,28/08/2024,0,S
+EV-0058,VICTOR GIL LOPEZ,613584352,Madrid,Open de Madrid,campeonato,naranja,01/09/2024,25,S
+EV-0059,INES RAMOS MARTIN,765865165,Madrid,Clase de prueba,clase_prueba,blanco,05/09/2024,0,S
+EV-0060,ANDREA RUIZ MEDINA,(+34) 612 967622,Madrid,Clase de prueba,clase_prueba,blanco,08/09/2024,0,S
+EV-0061,Gonzalo Ramos Cortés,627872000,Las Rozas,Clase de prueba,clase_prueba,blanco,12/09/2024,0,S
+EV-0062,Andrés Molina Cortés,716417698,Las Rozas,Clase de prueba,clase_prueba,blanco,13/09/2024,0,S
+EV-0063,Héctor Martín Álvarez,704568252,Madrid,Seminario de katame-waza,seminario,blanco,24/09/2024,35,S
+EV-0064,victor sanz moreno,664076784,Majadahonda,Clase de prueba,clase_prueba,blanco,26/09/2024,0,S
+EV-0065,marcos martinez ramos,667-724-921,Aravaca,Clase de prueba,clase_prueba,blanco,12/10/2024,0,S
+EV-0066,HUGO ORTIZ,676-159-823,Getafe,Clase de prueba,clase_prueba,blanco,13/10/2024,0,S
+EV-0067,Alicia Marín Ramos,798246588,Aravaca,Clase de prueba,clase_prueba,blanco,14/10/2024,0,S
+EV-0068,tomas garrido ortega,748-432-803,Alcorcón,Clase de prueba,clase_prueba,blanco,15/10/2024,0,S
+EV-0069,Tomás Gómez,740214462,Pozuelo de Alarcón,Clase de prueba,clase_prueba,blanco,17/10/2024,0,S
+EV-0069,Tomás Gómez,740214462,Pozuelo de Alarcón,Clase de prueba,clase_prueba,blanco,17/10/2024,0,S
+EV-0070,Diego Martínez Rodríguez,679951193,Madrid,Seminario de defensa personal,seminario,naranja,17/10/2024,30,S
+EV-0071,682 28 74 12,,Madrid,Clase de prueba,clase_prueba,blanco,24/10/2024,0,S
+EV-0072,Inés Ramos,765865165,Madrid,Seminario de katame-waza,seminario,amarillo,29/10/2024,35,S
+EV-0073,Claudia Delgado Rubio,710671698,Madrid,Clase de prueba,clase_prueba,blanco,30/10/2024,0,S
+EV-0074,ivan serrano,0034636959111,Pozuelo de Alarcón,Clase de prueba,clase_prueba,blanco,04/11/2024,0,N
+EV-0075,ROCÍO GIL,755159723,Alcorcón,Clase de prueba,clase_prueba,blanco,05/11/2024,0,S
+EV-0076,Inés Ramírez Ramos,783532505,Madrid,Clase de prueba,clase_prueba,blanco,05/11/2024,0,S
+EV-0077,Nicolás Ramírez García,601068213,Madrid,Clase de prueba,clase_prueba,blanco,08/11/2024,0,S
+EV-0078,hector martin alvarez,704568252,Madrid,Liga interclubes,campeonato,blanco,22/11/2024,20,S
+EV-0079,Diego Martínez,679951193,Madrid,Seminario de katame-waza,seminario,naranja,23/11/2024,35,N
+EV-0080,Claudia Castillo López,633557530,Madrid,Clase de prueba,clase_prueba,blanco,29/11/2024,0,S
+EV-0081,Inés Lozano Jiménez,791961123,Aravaca,Clase de prueba,clase_prueba,blanco,03/12/2024,0,N
+EV-0082,Samuel Suárez Gutiérrez,607222975,Majadahonda,Liga interclubes,campeonato,azul,05/12/2024,20,S
+EV-0083,nuria morales santos,0034761712048,Pozuelo de Alarcón,Clase de prueba,clase_prueba,blanco,06/12/2024,0,S
+EV-0084,Marcos Navarro Ruiz,645534650,Madrid,Clase de prueba,clase_prueba,blanco,08/12/2024,0,S
+EV-0085,  Claudia  Blanco  Núñez ,633 50 57 26,Majadahonda,Seminario de defensa personal,seminario,verde,13/12/2024,30,S
+EV-0086,678 22 13 35,,Pozuelo de Alarcón,Clase de prueba,clase_prueba,blanco,19/12/2024,0,S
+EV-0087,Paula Alonso Gutiérrez,776799949,Getafe,Seminario de defensa personal,seminario,marrón,22/12/2024,30,S
+EV-0087,Paula Alonso Gutiérrez,776799949,Getafe,Seminario de defensa personal,seminario,marrón,22/12/2024,30,S
+EV-0088,Nuria Morales Santos,761712048,Pozuelo de Alarcón,Seminario de defensa personal,seminario,amarillo,23/12/2024,30,S
+EV-0089,Jaime Sánchez Delgado,789405166,Madrid,Clase de prueba,clase_prueba,blanco,25/12/2024,0,N
+EV-0090,Sergio Moreno Lozano,613377868,Madrid,Clase de prueba,clase_prueba,blanco,01/01/2025,0,S
+EV-0091,ivan serrano,0034636959111,Pozuelo de Alarcón,Liga interclubes,campeonato,amarillo,03/01/2025,20,S
+EV-0092,Raúl Ortega Guerrero,623232480,Pozuelo de Alarcón,Liga interclubes,campeonato,negro,13/01/2025,20,S
+EV-0093,Cristina García,733649852,Madrid,Seminario de katame-waza,seminario,negro,21/01/2025,35,S
+EV-0094,Laura Navarro Ramos,776993849,Madrid,Clase de prueba,clase_prueba,blanco,24/01/2025,0,S
+EV-0095,Jorge Gómez,722609359,Pozuelo de Alarcón,Seminario de defensa personal,seminario,marrón,24/01/2025,30,S
+EV-0096,Tomás Pérez Navarro,640463959,Majadahonda,Seminario de defensa personal,seminario,verde,25/01/2025,30,S
+EV-0097,  María  Iglesias ,735-591-287,Madrid,Clase de prueba,clase_prueba,blanco,29/01/2025,0,N
+EV-0098,Jaime Iglesias,735879582,Madrid,Clase de prueba,clase_prueba,blanco,01/02/2025,0,S
+EV-0099,María Torres,693194993,Getafe,Seminario de katame-waza,seminario,naranja,01/02/2025,35,S
+EV-0100,Jorge Navarro Torres,732590159,Madrid,Clase de prueba,clase_prueba,blanco,10/02/2025,0,N
+EV-0101,Noelia Castillo,600177805,Alcorcón,Seminario de defensa personal,seminario,blanco,10/02/2025,30,N
+EV-0102,Marcos Iglesias,709519623,Madrid,Seminario de katame-waza,seminario,naranja,10/03/2025,35,N
+EV-0103,Jorge Castro Rubio,602512567,Boadilla del Monte,Clase de prueba,clase_prueba,blanco,12/03/2025,0,S
+EV-0104,Patricia González Rubio,604190162,Majadahonda,Seminario de defensa personal,seminario,naranja,25/03/2025,30,S
+EV-0105,Andrea Castillo González,761510647,Aravaca,Clase de prueba,clase_prueba,blanco,26/03/2025,0,S
+EV-0106,Gonzalo Sanz Alonso,674635571,Boadilla del Monte,Seminario de defensa personal,seminario,azul,26/03/2025,30,N
+EV-0107,Andrea Serrano Ramírez,680616748,Madrid,Clase de prueba,clase_prueba,blanco,01/04/2025,0,S
+EV-0108,BEATRIZ CASTILLO,757558600,Boadilla del Monte,Clase de prueba,clase_prueba,blanco,07/04/2025,0,S
+EV-0109,VICTOR RUIZ SUAREZ,731-730-927,Madrid,Seminario de defensa personal,seminario,naranja,07/04/2025,30,S
+EV-0110,Hugo Navarro Garrido,792840186,Majadahonda,Clase de prueba,clase_prueba,blanco,19/04/2025,0,N
+EV-0111,Claudia Ruiz García,777964386,Madrid,Clase de prueba,clase_prueba,blanco,20/04/2025,0,S
+EV-0112,  Julia  Martín  Hernández ,766-699-310,Alcorcón,Seminario de katame-waza,seminario,blanco,21/04/2025,35,N
+EV-0113,Javier Suárez Moreno,748286729,Boadilla del Monte,Clase de prueba,clase_prueba,blanco,21/04/2025,0,S
+EV-0114,Mario Suárez Hernández,626810662,Pozuelo de Alarcón,Clase de prueba,clase_prueba,blanco,23/04/2025,0,S
+EV-0115,Jorge Iglesias,645956575,Las Rozas,Clase de prueba,clase_prueba,blanco,24/04/2025,0,S
+EV-0116,755 15 97 23,,Alcorcón,Open de Madrid,campeonato,blanco,24/04/2025,25,S
+EV-0117,Samuel Domínguez Medina,647204697,Pozuelo de Alarcón,Clase de prueba,clase_prueba,blanco,27/04/2025,0,S
+EV-0118,JORGE HERNANDEZ GUERRERO,776 73 11 57,Boadilla del Monte,Clase de prueba,clase_prueba,blanco,28/04/2025,0,N
+EV-0119,Claudia Ramírez García,605064604,Alcorcón,Seminario de katame-waza,seminario,blanco,30/04/2025,35,S
+EV-0120,JULIA MARTIN GARRIDO,614014584,Madrid,Clase de prueba,clase_prueba,blanco,06/05/2025,0,N
+EV-0121,  Álvaro  Castillo ,+34 750230871,Madrid,Clase de prueba,clase_prueba,blanco,09/05/2025,0,S
+EV-0122,Marta Sánchez Lozano,607849354,Pozuelo de Alarcón,Clase de prueba,clase_prueba,blanco,10/05/2025,0,N
+EV-0123,Paula Alonso Gutiérrez,776799949,Getafe,Seminario de defensa personal,seminario,marrón,15/05/2025,30,S
+EV-0124,Sara Ramírez Lozano,659105901,Majadahonda,Seminario de katame-waza,seminario,blanco,15/05/2025,35,S
+EV-0125,Samuel González,707246021,Pozuelo de Alarcón,Clase de prueba,clase_prueba,blanco,22/05/2025,0,S
+EV-0126,Marcos Moreno Molina,628776956,Boadilla del Monte,Liga interclubes,campeonato,azul,23/05/2025,20,S
+EV-0127,oscar rubio garcia,720949275,Las Rozas,Clase de prueba,clase_prueba,blanco,24/05/2025,0,S
+EV-0128,Cristina Ortega,643661508,Getafe,Seminario de katame-waza,seminario,verde,29/05/2025,35,S
+EV-0129,NICOLAS RAMIREZ GARCIA,601-068-213,Madrid,Seminario de defensa personal,seminario,amarillo,30/05/2025,30,S
+EV-0130,Raúl Ortega Alonso,730655666,Madrid,Clase de prueba,clase_prueba,blanco,01/06/2025,0,S
+EV-0131,Javier García Navarro,725801892,Pozuelo de Alarcón,Seminario de defensa personal,seminario,negro,08/06/2025,30,S
+EV-0132,Sergio Medina Romero,633951328,Madrid,Clase de prueba,clase_prueba,blanco,10/06/2025,0,N
+EV-0133,Tomás Martínez,796271763,Alcorcón,Liga interclubes,campeonato,negro,16/06/2025,20,N
+EV-0134,  Irene  Suárez  Díaz ,0034654276617,Madrid,Clase de prueba,clase_prueba,blanco,17/06/2025,0,S
+EV-0135,Andrea Ramírez Gutiérrez,630636787,Alcorcón,Seminario de defensa personal,seminario,amarillo,22/06/2025,30,S
+EV-0136,Silvia Marín Santos,636963637,Madrid,Liga interclubes,campeonato,amarillo,24/06/2025,20,N
+EV-0137,  Andrés  Molina ,(+34) 796 760816,Madrid,Clase de prueba,clase_prueba,blanco,26/06/2025,0,S
+EV-0138,Raúl Ortega,730655666,Madrid,Seminario de defensa personal,seminario,blanco,10/07/2025,30,S
+EV-0139,Ana Castillo,601107703,Madrid,Clase de prueba,clase_prueba,blanco,13/07/2025,0,S
+EV-0140,Rubén Núñez,748878164,Madrid,Clase de prueba,clase_prueba,blanco,14/07/2025,0,S
+EV-0141,victor diaz,+34 796342639,Las Rozas,Clase de prueba,clase_prueba,blanco,28/07/2025,0,N
+EV-0142,SILVIA MARÍN SANTOS,636963637,Madrid,Seminario de defensa personal,seminario,blanco,30/07/2025,30,S
+EV-0143,Sara Vázquez Gómez,758875020,Madrid,Seminario de defensa personal,seminario,blanco,01/08/2025,30,S
+EV-0144,Silvia Vázquez,631304681,Madrid,Clase de prueba,clase_prueba,blanco,03/08/2025,0,S
+EV-0145,HECTOR MARTIN ALVAREZ,704-568-252,Madrid,Liga interclubes,campeonato,blanco,15/08/2025,20,S
+EV-0146,Julia Serrano Muñoz,772706229,Madrid,Clase de prueba,clase_prueba,blanco,16/08/2025,0,N
+EV-0147,nuria alonso fernandez,0034612757111,Madrid,Liga interclubes,campeonato,azul,17/08/2025,20,S
+EV-0148,Óscar Ortiz Romero,656129743,Getafe,Seminario de defensa personal,seminario,azul,18/08/2025,30,S
+EV-0149,Mario Morales Medina,617869393,Madrid,Clase de prueba,clase_prueba,blanco,21/08/2025,0,S
+EV-0150,  Óscar  Rubio  García ,+34 720949275,Las Rozas,Liga interclubes,campeonato,blanco,22/08/2025,20,N
+EV-0151,Lorena Castro Iglesias,717147343,Majadahonda,Liga interclubes,campeonato,verde,24/08/2025,20,S
+EV-0152,Adrián Vázquez,704312075,Madrid,Clase de prueba,clase_prueba,blanco,26/08/2025,0,S
+EV-0153,TOMAS DOMINGUEZ,799 43 27 35,Las Rozas,Liga interclubes,campeonato,marrón,01/09/2025,20,S
+EV-0154,Claudia Ramos,624554896,Madrid,Seminario de katame-waza,seminario,marrón,01/09/2025,35,S
+EV-0155,  Tomás  Pérez ,640463959,Majadahonda,Seminario de defensa personal,seminario,verde,04/09/2025,30,S
+EV-0156,Jorge Hernández Guerrero,776731157,Boadilla del Monte,Liga interclubes,campeonato,amarillo,04/09/2025,20,S
+EV-0157,Noelia López Morales,744282113,Madrid,Clase de prueba,clase_prueba,blanco,13/09/2025,0,S
+EV-0158,Silvia Marín,636963637,Madrid,Open de Madrid,campeonato,blanco,15/09/2025,25,S
+EV-0159,Sergio Martínez,622502293,Getafe,Open de Madrid,campeonato,azul,19/09/2025,25,S
+EV-0160,OSCAR FERNANDEZ GONZALEZ,619909701,Aravaca,Clase de prueba,clase_prueba,blanco,21/09/2025,0,N
+EV-0161,Mario Moreno,692338608,Alcorcón,Liga interclubes,campeonato,verde,23/09/2025,20,N
+EV-0162,Paula Gómez Romero,767997407,Pozuelo de Alarcón,Clase de prueba,clase_prueba,blanco,05/10/2025,0,N
+EV-0163,RAÚL ORTEGA ALONSO,(+34) 730 655666,Madrid,Liga interclubes,campeonato,blanco,08/10/2025,20,N
+EV-0164,Gonzalo Sanz Alonso,674635571,Boadilla del Monte,Seminario de defensa personal,seminario,azul,08/10/2025,30,S
+EV-0165,María Navarro Delgado,693249722,Madrid,Open de Madrid,campeonato,amarillo,09/10/2025,25,S
+EV-0166,MARTA LOPEZ,783152841,Madrid,Clase de prueba,clase_prueba,blanco,10/10/2025,0,S
+EV-0167,Andrés Gutiérrez,715398838,Madrid,Clase de prueba,clase_prueba,blanco,10/10/2025,0,N
+EV-0168,SERGIO ROMERO,0034699804595,Madrid,Clase de prueba,clase_prueba,blanco,12/10/2025,0,S
+EV-0169,Diego Serrano,685025936,Alcorcón,Clase de prueba,clase_prueba,blanco,14/10/2025,0,S
+EV-0170,Jorge Hernández Guerrero,776731157,Boadilla del Monte,Seminario de defensa personal,seminario,naranja,14/10/2025,30,N
+EV-0171,  Óscar  Pérez  Morales ,719446375,Madrid,Clase de prueba,clase_prueba,blanco,18/10/2025,0,S
+EV-0172,Adrián Romero Álvarez,622386766,Madrid,Clase de prueba,clase_prueba,blanco,18/10/2025,0,S
+EV-0173,Claudia Núñez Cortés,689720937,Boadilla del Monte,Liga interclubes,campeonato,marrón,18/10/2025,20,N
+EV-0173,Claudia Núñez Cortés,689720937,Boadilla del Monte,Liga interclubes,campeonato,marrón,18/10/2025,20,N
+EV-0174,Héctor Iglesias González,695008714,Boadilla del Monte,Clase de prueba,clase_prueba,blanco,21/10/2025,0,S
+EV-0175,Lucía Sanz González,627768436,Madrid,Clase de prueba,clase_prueba,blanco,21/10/2025,0,S
+EV-0176,Patricia Lozano Ramírez,607937100,Alcorcón,Clase de prueba,clase_prueba,blanco,22/10/2025,0,N
+EV-0177,Andrés Hernández Moreno,632429717,Pozuelo de Alarcón,Clase de prueba,clase_prueba,blanco,28/10/2025,0,S
+EV-0178,Javier Suárez Moreno,748286729,Boadilla del Monte,Seminario de defensa personal,seminario,amarillo,02/11/2025,30,N
+EV-0179,Iván Blanco Guerrero,631544216,Boadilla del Monte,Liga interclubes,campeonato,azul,02/11/2025,20,N
+EV-0180,Nicolás Domínguez García,650082042,Madrid,Clase de prueba,clase_prueba,blanco,07/11/2025,0,S
+EV-0181,Jorge Díaz Castro,775629388,Madrid,Clase de prueba,clase_prueba,blanco,08/11/2025,0,S
+EV-0182,Inés Ramos Martín,765865165,Madrid,Open de Madrid,campeonato,blanco,18/11/2025,25,S
+EV-0183,Jorge Hernández Guerrero,776731157,Boadilla del Monte,Seminario de defensa personal,seminario,amarillo,18/11/2025,30,S
+EV-0184,Sergio Alonso Rodríguez,635226504,Madrid,Open de Madrid,campeonato,verde,21/11/2025,25,S
+EV-0185,LORENA MORENO LOZANO,653 07 86 97,Madrid,Seminario de katame-waza,seminario,marrón,25/11/2025,35,N
+EV-0186,Jaime Ramírez,604741155,Getafe,Seminario de katame-waza,seminario,naranja,30/11/2025,35,N
+EV-0187,Gonzalo Ramírez Díaz,657497379,Getafe,Clase de prueba,clase_prueba,blanco,06/12/2025,0,N
+EV-0188,  Diego  Serrano ,685025936,Alcorcón,Liga interclubes,campeonato,amarillo,16/12/2025,20,N
+EV-0189,NICOLAS MARIN,+34 710386425,Pozuelo de Alarcón,Clase de prueba,clase_prueba,blanco,24/12/2025,0,S
+EV-0190,cristina gonzalez,(+34) 736 114250,Madrid,Seminario de katame-waza,seminario,naranja,27/12/2025,35,N
+EV-0191,Víctor Gil López,613584352,Madrid,Seminario de defensa personal,seminario,naranja,28/12/2025,30,S
+EV-0192,Julia Martín Hernández,766699310,Alcorcón,Open de Madrid,campeonato,blanco,30/12/2025,25,S
+EV-0193,Diego Serrano Ruiz,685025936,Alcorcón,Open de Madrid,campeonato,blanco,30/12/2025,25,S
+EV-0194,MARIA GARRIDO NUNEZ,690-493-040,Boadilla del Monte,Seminario de defensa personal,seminario,naranja,02/01/2026,30,S
+EV-0195,Héctor Torres Romero,708314865,Madrid,Seminario de defensa personal,seminario,verde,02/01/2026,30,S
+EV-0196,PATRICIA MARIN MORENO,692 76 46 48,Majadahonda,Clase de prueba,clase_prueba,blanco,04/01/2026,0,S
+EV-0197,Mario Rodríguez,619148499,Boadilla del Monte,Clase de prueba,clase_prueba,blanco,06/01/2026,0,N
+EV-0198,David Santos Delgado,647923287,Las Rozas,Clase de prueba,clase_prueba,blanco,10/01/2026,0,S
+EV-0199,HUGO GOMEZ,651-868-996,Aravaca,Clase de prueba,clase_prueba,blanco,13/01/2026,0,S
+EV-0200,TOMAS DOMINGUEZ LOPEZ,799432735,Las Rozas,Seminario de defensa personal,seminario,marrón,15/01/2026,30,N
+EV-0201,JULIA MARTÍN HERNÁNDEZ,766-699-310,Alcorcón,Open de Madrid,campeonato,blanco,19/01/2026,25,S
+EV-0202,Iván Domínguez,704485289,Aravaca,Clase de prueba,clase_prueba,blanco,20/01/2026,0,N
+EV-0203,Marcos Iglesias,709519623,Madrid,Liga interclubes,campeonato,amarillo,23/01/2026,20,S
+EV-0204,David Martín Fernández,770747158,Madrid,Clase de prueba,clase_prueba,blanco,26/01/2026,0,N
+EV-0205,Rubén Delgado,714752784,Madrid,Clase de prueba,clase_prueba,blanco,29/01/2026,0,N
+EV-0206,  Hugo  Gómez ,0034651868996,Aravaca,Seminario de defensa personal,seminario,blanco,04/02/2026,30,N
+EV-0207,Alicia González Torres,772119115,Madrid,Clase de prueba,clase_prueba,blanco,08/02/2026,0,S
+EV-0208,Alicia Núñez Vázquez,675052035,Boadilla del Monte,Clase de prueba,clase_prueba,blanco,10/02/2026,0,S
+EV-0209,Alejandro Jiménez Ramos,608565671,Las Rozas,Clase de prueba,clase_prueba,blanco,17/02/2026,0,S
+EV-0210,Lorena Fernández Vázquez,669562384,Aravaca,Clase de prueba,clase_prueba,blanco,17/02/2026,0,S
+EV-0211,Tomás Martínez Domínguez,796271763,Alcorcón,Seminario de katame-waza,seminario,negro,25/02/2026,35,N
+EV-0212,Alejandro Ortiz Suárez,606503165,Pozuelo de Alarcón,Seminario de defensa personal,seminario,marrón,05/03/2026,30,S
+EV-0213,CARMEN FERNANDEZ CORTES,672989503,Madrid,Clase de prueba,clase_prueba,blanco,06/03/2026,0,N
+EV-0214,Nuria Blanco,746903414,Aravaca,Clase de prueba,clase_prueba,blanco,09/03/2026,0,S
+EV-0215,Marcos Moreno Molina,628776956,Boadilla del Monte,Liga interclubes,campeonato,azul,11/03/2026,20,N
+EV-0216,Raquel Alonso Iglesias,608565671,Alcorcón,Clase de prueba,clase_prueba,blanco,12/03/2026,0,S
+EV-0217,Víctor Gutiérrez,748206005,Alcorcón,Seminario de defensa personal,seminario,amarillo,12/03/2026,30,S
+EV-0218,Rubén Delgado,714752784,Madrid,Seminario de defensa personal,seminario,blanco,15/03/2026,30,N
+EV-0219,INÉS SERRANO RAMÍREZ,0034794449005,Madrid,Clase de prueba,clase_prueba,blanco,15/03/2026,0,S
+EV-0220,Sergio Martínez,622502293,Getafe,Open de Madrid,campeonato,azul,15/03/2026,25,S
+EV-0221,alejandro rodriguez,+34 751887214,Madrid,Clase de prueba,clase_prueba,blanco,16/03/2026,0,N
+EV-0222,MARIA GARRIDO NUNEZ,69049304,Boadilla del Monte,Seminario de katame-waza,seminario,naranja,18/03/2026,35,S
+EV-0223,NOELIA MARTIN SANTOS,690355459,Las Rozas,Clase de prueba,clase_prueba,blanco,18/03/2026,0,N
+EV-0224,Carmen Sánchez Castro,613337161,Madrid,Clase de prueba,clase_prueba,blanco,20/03/2026,0,S
+EV-0225,Marcos Navarro Ruiz,645534650,Madrid,Open de Madrid,campeonato,blanco,20/03/2026,25,N
+EV-0226,claudia ramos,0034624554896,Madrid,Open de Madrid,campeonato,marrón,23/03/2026,25,S
+EV-0227,Mario Morales,617869393,Madrid,Seminario de katame-waza,seminario,blanco,24/03/2026,35,S
+EV-0228,Rubén Molina Garrido,750627478,Las Rozas,Clase de prueba,clase_prueba,blanco,27/03/2026,0,N
+EV-0229,María Navarro,693249722,Madrid,Seminario de katame-waza,seminario,blanco,27/03/2026,35,S
+EV-0230,Sara Ramírez Lozano,659105901,Majadahonda,Liga interclubes,campeonato,amarillo,30/03/2026,20,S
+EV-0231,elena torres guerrero,617-083-917,Majadahonda,Seminario de defensa personal,seminario,azul,05/04/2026,30,N
+EV-0232,792 28 95 54,,Pozuelo de Alarcón,Clase de prueba,clase_prueba,blanco,06/04/2026,0,S
+EV-0233,Alicia López Blanco,731513517,Majadahonda,Clase de prueba,clase_prueba,blanco,08/04/2026,0,S
+EV-0234,  Hugo  Santos  Blanco ,0034779608883,Madrid,Clase de prueba,clase_prueba,blanco,08/04/2026,0,S
+EV-0235,Nicolás Blanco,750731507,Alcorcón,Clase de prueba,clase_prueba,blanco,08/04/2026,0,S
+EV-0236,Claudia Marín,722266972,Boadilla del Monte,Clase de prueba,clase_prueba,blanco,09/04/2026,0,S
+EV-0237,Cristina González,736114250,Madrid,Liga interclubes,campeonato,naranja,11/04/2026,20,S
+EV-0238,ADRIAN NAVARRO,683-988-348,Madrid,Clase de prueba,clase_prueba,blanco,12/04/2026,0,S
+EV-0239,PABLO SERRANO SANTOS,(+34) 684 392245,Getafe,Liga interclubes,campeonato,amarillo,14/04/2026,20,N
+EV-0240,RAQUEL ALONSO IGLESIAS,(+34) 608 565671,Alcorcón,Liga interclubes,campeonato,amarillo,22/04/2026,20,S
+EV-0240,RAQUEL ALONSO IGLESIAS,(+34) 608 565671,Alcorcón,Liga interclubes,campeonato,amarillo,22/04/2026,20,S
+EV-0241,LORENA FERNÁNDEZ VÁZQUEZ,669562384,Aravaca,Liga interclubes,campeonato,amarillo,24/04/2026,20,N
+EV-0242,Samuel Suárez,607222975,Majadahonda,Seminario de defensa personal,seminario,azul,25/04/2026,30,S
+EV-0243,Hugo Suárez Jiménez,689143495,Madrid,Clase de prueba,clase_prueba,blanco,28/04/2026,0,N
+EV-0244,Noelia Castillo Lozano,600177805,Alcorcón,Seminario de katame-waza,seminario,amarillo,29/04/2026,35,N
+EV-0245,Paula Garrido Sanz,712288832,Getafe,Clase de prueba,clase_prueba,blanco,29/04/2026,0,N
+EV-0246,630 63 67 87,,Alcorcón,Seminario de defensa personal,seminario,amarillo,03/05/2026,30,S
+EV-0247,Javier Suárez Moreno,748286729,Boadilla del Monte,Open de Madrid,campeonato,amarillo,05/05/2026,25,N
+EV-0248,ALEJANDRO RUIZ MUNOZ,+34 689151445,Majadahonda,Clase de prueba,clase_prueba,blanco,10/05/2026,0,S
+EV-0249,Víctor Garrido Rubio,708905349,Madrid,Clase de prueba,clase_prueba,blanco,11/05/2026,0,S
+EV-0250,Marcos Molina López,746857712,Majadahonda,Clase de prueba,clase_prueba,blanco,13/05/2026,0,S
+EV-0251,Álvaro González,753754933,Madrid,Clase de prueba,clase_prueba,blanco,14/05/2026,0,S
+EV-0252,Iván Domínguez Núñez,704485289,Aravaca,Seminario de defensa personal,seminario,blanco,17/05/2026,30,S
+EV-0253,claudia nunez cortes,689720937,Boadilla del Monte,Liga interclubes,campeonato,marrón,25/05/2026,20,S
+EV-0254,Nuria Blanco Martínez,746903414,Aravaca,Liga interclubes,campeonato,amarillo,30/05/2026,20,S
+EV-0255,Lorena Fernández Vázquez,669562384,Aravaca,Open de Madrid,campeonato,amarillo,31/05/2026,25,N
+EV-0256,María Romero Ramírez,605317850,Alcorcón,Seminario de defensa personal,seminario,naranja,02/06/2026,30,S
+EV-0257,Víctor Jiménez,783268361,Aravaca,Clase de prueba,clase_prueba,blanco,03/06/2026,0,S
+EV-0258,CARMEN FERNANDEZ CORTES,672989503,Madrid,Open de Madrid,campeonato,blanco,09/06/2026,25,S
+EV-0259,Sergio Garrido,692124910,Madrid,Seminario de defensa personal,seminario,azul,09/06/2026,30,N
+EV-0260,Julia Torres Fernández,694537158,Getafe,Seminario de defensa personal,seminario,blanco,17/06/2026,30,S
+EV-0261,Irene Iglesias Morales,601317014,Alcorcón,Clase de prueba,clase_prueba,blanco,20/06/2026,0,S
+EV-0262,María Díaz,702490942,Madrid,Clase de prueba,clase_prueba,blanco,25/06/2026,0,S
+EV-0263,Sara Ramírez Lozano,659105901,Majadahonda,Seminario de katame-waza,seminario,blanco,29/06/2026,35,S
+EV-0264,616 91 22 56,,Boadilla del Monte,Seminario de defensa personal,seminario,marrón,30/06/2026,30,S
+EV-0265,Alejandro Ruiz Núñez,720149741,Alcorcón,Clase de prueba,clase_prueba,blanco,06/07/2026,0,S
+EV-0266,720 94 92 75,,Las Rozas,Open de Madrid,campeonato,blanco,10/07/2026,25,N
+EV-0267,Andrea Fernández,668636973,Madrid,Clase de prueba,clase_prueba,blanco,13/07/2026,0,S
+EV-0268,Pablo Serrano,684392245,Getafe,Liga interclubes,campeonato,amarillo,19/07/2026,20,N
+EV-0269,Lorena Rubio Sanz,743420602,Madrid,Clase de prueba,clase_prueba,blanco,22/07/2026,0,S
+EV-0270,NICOLÁS MARÍN,+34 710386425,Pozuelo de Alarcón,Seminario de defensa personal,seminario,blanco,30/07/2026,30,S
+EV-0271,María Díaz Morales,786913671,Madrid,Clase de prueba,clase_prueba,blanco,30/07/2026,0,S
+EV-0272,Nuria Morales,761712048,Pozuelo de Alarcón,Liga interclubes,campeonato,amarillo,08/08/2026,20,S
+EV-0273,Tomás Blanco Torres,669497214,Pozuelo de Alarcón,Clase de prueba,clase_prueba,blanco,10/08/2026,0,S
+EV-0274,PABLO CASTILLO SUÁREZ,725 39 86 29,Alcorcón,Clase de prueba,clase_prueba,blanco,12/08/2026,0,N
+EV-0275,Nuria Blanco,746903414,Aravaca,Seminario de defensa personal,seminario,naranja,17/08/2026,30,S
+EV-0276,Julia Molina Fernández,700845203,Majadahonda,Clase de prueba,clase_prueba,blanco,18/08/2026,0,N
+EV-0277,Ana Moreno Díaz,788270225,Madrid,Clase de prueba,clase_prueba,blanco,19/08/2026,0,S
+EV-0278,MARÍA TORRES HERNÁNDEZ,693194993,Getafe,Liga interclubes,campeonato,naranja,25/08/2026,20,S
+EV-0279,Jorge Castro Moreno,711845165,Las Rozas,Clase de prueba,clase_prueba,blanco,30/08/2026,0,S
+EV-0280,CRISTINA RAMOS MEDINA,667634894,Getafe,Clase de prueba,clase_prueba,blanco,03/09/2026,0,N
+EV-0281,Cristina Hernández Domínguez,680810994,Madrid,Clase de prueba,clase_prueba,blanco,09/09/2026,0,S
+EV-0282,CLAUDIA RAMÍREZ GARCÍA,605 06 46 04,Alcorcón,Seminario de katame-waza,seminario,blanco,13/09/2026,35,S
+EV-0283,Inés Navarro Castillo,668840778,Madrid,Open de Madrid,campeonato,naranja,22/09/2026,25,S
+EV-0284,Andrea Ramírez,630636787,Alcorcón,Open de Madrid,campeonato,amarillo,25/09/2026,25,S
+EV-0285,ROCÍO NÚÑEZ,784 12 07 34,Getafe,Clase de prueba,clase_prueba,blanco,25/09/2026,0,N
+EV-0286,Iván Domínguez Núñez,704485289,Aravaca,Open de Madrid,campeonato,blanco,26/09/2026,25,S
+EV-0287,Andrés Gómez Muñoz,629209541,Majadahonda,Clase de prueba,clase_prueba,blanco,26/09/2026,0,N
+EV-0288,Carmen Fernández Cortés,672989503,Madrid,Open de Madrid,campeonato,blanco,30/09/2026,25,S
+EV-0289,María Romero Ramírez,605317850,Alcorcón,Open de Madrid,campeonato,amarillo,01/10/2026,25,N
+EV-0290,Mario Morales Medina,617869393,Madrid,Seminario de defensa personal,seminario,blanco,01/10/2026,30,N
+EV-0291,Tomás Martínez Domínguez,796271763,Alcorcón,Seminario de defensa personal,seminario,marrón,02/10/2026,30,S
+EV-0292,INÉS NAVARRO CASTILLO,+34 668840778,Madrid,Open de Madrid,campeonato,naranja,02/10/2026,25,S
+EV-0293,CLAUDIA BLANCO NÚÑEZ,0034633505726,Majadahonda,Liga interclubes,campeonato,verde,02/10/2026,20,S
+EV-0294,Mario Guerrero Torres,748853464,Aravaca,Clase de prueba,clase_prueba,blanco,04/10/2026,0,S
+EV-0295,Ana Sanz Martín,648176284,Madrid,Clase de prueba,clase_prueba,blanco,05/10/2026,0,S
+EV-0296,ANA CASTILLO,+34 686529067,Madrid,Clase de prueba,clase_prueba,blanco,05/10/2026,0,S
+EV-0297,  Víctor  Santos  Jiménez ,(+34) 769 492723,Madrid,Clase de prueba,clase_prueba,blanco,06/10/2026,0,S
+EV-0298,Óscar Domínguez Cortés,610436547,Madrid,Clase de prueba,clase_prueba,blanco,06/10/2026,0,S
+EV-0299,Inés Serrano Ramírez,794449005,Madrid,Seminario de defensa personal,seminario,amarillo,06/10/2026,30,S
+EV-0300,HECTOR MORALES HERNANDEZ,674-877-185,Majadahonda,Clase de prueba,clase_prueba,blanco,08/10/2026,0,N
+EV-0301,Sara Vázquez Gómez,758875020,Madrid,Open de Madrid,campeonato,blanco,11/10/2026,25,S
+EV-0302,Nicolás López Delgado,662262140,Getafe,Clase de prueba,clase_prueba,blanco,14/10/2026,0,S
+EV-0303,Iván Serrano Díaz,636959111,Pozuelo de Alarcón,Seminario de defensa personal,seminario,amarillo,16/10/2026,30,N
+EV-0304,LORENA HERNANDEZ ORTEGA,+34 750549967,Madrid,Clase de prueba,clase_prueba,blanco,16/10/2026,0,N
+EV-0305,Jorge Castro,711845165,Las Rozas,Liga interclubes,campeonato,blanco,18/10/2026,20,S
+EV-0306,Jorge Domínguez,622424669,Getafe,Seminario de katame-waza,seminario,amarillo,21/10/2026,35,N
+EV-0307,Nuria Blanco Martínez,746903414,Aravaca,Seminario de katame-waza,seminario,blanco,22/10/2026,35,S
+EV-0308,Inés Serrano Ramírez,794449005,Madrid,Seminario de katame-waza,seminario,amarillo,22/10/2026,35,S
+EV-0309,Víctor Santos,769492723,Madrid,Open de Madrid,campeonato,blanco,23/10/2026,25,S
+EV-0310,  Jorge  Castro  Moreno ,711845165,Las Rozas,Seminario de katame-waza,seminario,blanco,24/10/2026,35,N
+EV-0311,HUGO GÓMEZ,651868996,Aravaca,Liga interclubes,campeonato,blanco,24/10/2026,20,N
+EV-0312,Carmen Fernández Cortés,672989503,Madrid,Liga interclubes,campeonato,amarillo,26/10/2026,20,S
+EV-0313,Alejandro Ramírez García,751905900,Boadilla del Monte,Clase de prueba,clase_prueba,blanco,26/10/2026,0,S
+EV-0314,Iván Domínguez Núñez,704485289,Aravaca,Seminario de katame-waza,seminario,blanco,27/10/2026,35,S
+EV-0315,LORENA FERNÁNDEZ VÁZQUEZ,669562384,Aravaca,Open de Madrid,campeonato,blanco,28/10/2026,25,S
+EV-0316,Marta Castillo Sánchez,689787089,Alcorcón,Clase de prueba,clase_prueba,blanco,02/11/2026,0,S
+EV-0317,Jorge Domínguez Torres,622424669,Getafe,Open de Madrid,campeonato,blanco,08/11/2026,25,S
+EV-0318,Alejandro Ruiz Núñez,720149741,Alcorcón,Seminario de defensa personal,seminario,blanco,09/11/2026,30,S
+EV-0319,Rocío Cortés,755257498,Madrid,Clase de prueba,clase_prueba,blanco,09/11/2026,0,S
+EV-0320,Raquel Alonso,608565671,Alcorcón,Open de Madrid,campeonato,blanco,10/11/2026,25,S
+EV-0321,Rubén Molina Garrido,750627478,Las Rozas,Open de Madrid,campeonato,blanco,11/11/2026,25,S
+EV-0322,Andrés Jiménez,772194647,Madrid,Clase de prueba,clase_prueba,blanco,12/11/2026,0,S
+EV-0323,Jorge Castro Moreno,711845165,Las Rozas,Open de Madrid,campeonato,blanco,16/11/2026,25,S
+EV-0324,Sergio Romero Castillo,796871729,Madrid,Clase de prueba,clase_prueba,blanco,29/11/2026,0,S
+EV-0325,Víctor Santos Moreno,781296870,Majadahonda,Liga interclubes,campeonato,azul,29/11/2026,20,N
+EV-0326,Nuria Alonso Fernández,612757111,Madrid,Liga interclubes,campeonato,azul,30/11/2026,20,S
+EV-0327,Carmen Delgado Ortega,614469392,Madrid,Clase de prueba,clase_prueba,blanco,02/12/2026,0,S
+EV-0328,Alicia Martín,756696555,Las Rozas,Clase de prueba,clase_prueba,blanco,02/12/2026,0,S
+EV-0329,Lorena Castro Iglesias,717147343,Majadahonda,Seminario de defensa personal,seminario,verde,02/12/2026,30,S
+EV-0330,Jaime Navarro Blanco,742954700,Boadilla del Monte,Clase de prueba,clase_prueba,blanco,03/12/2026,0,N
+EV-0331,  Víctor  Lozano  Morales ,730723276,Madrid,Clase de prueba,clase_prueba,blanco,04/12/2026,0,S
+EV-0332,Pablo Serrano Santos,684392245,Getafe,Seminario de defensa personal,seminario,blanco,06/12/2026,30,S
+EV-0333,669 85 17 96,,Majadahonda,Open de Madrid,campeonato,azul,08/12/2026,25,S
+EV-0334,LORENA HERNANDEZ,0034750549967,Madrid,Seminario de katame-waza,seminario,blanco,10/12/2026,35,S
