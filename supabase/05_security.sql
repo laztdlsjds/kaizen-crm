@@ -25,6 +25,11 @@ drop policy if exists insert_segment on segment;
 create policy insert_segment on segment for insert to anon, authenticated
   with check (char_length(name) between 1 and 80 and jsonb_typeof(criteria) = 'object');
 
+-- Supabase grants ALL on every table AND view to anon by default. A simple view
+-- (segment_live) is auto-updatable and runs as its owner, which would let anyone
+-- edit segments through it, bypassing RLS. So: take everything away, then give
+-- back read access and the one insert.
+revoke all on all tables in schema public from anon, authenticated;
 grant select on all tables in schema public to anon, authenticated;
 grant insert on segment to anon, authenticated;
 grant usage on sequence segment_segment_id_seq to anon, authenticated;

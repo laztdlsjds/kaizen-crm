@@ -80,7 +80,7 @@ Two working segments, a replenishment and a re-permission segment, plus one jour
 
 ## How to run it
 
-Stack: Next.js on Vercel, Postgres on Supabase. In the Supabase SQL Editor run, in order, `supabase/01_schema.sql` → `02_normalisation.sql` → `03_resolution.sql` → `04_views_segments.sql` → `05_security.sql` → `06_seed_sources.sql` → `07_run.sql`. Then set `NEXT_PUBLIC_SUPABASE_URL` and `NEXT_PUBLIC_SUPABASE_ANON_KEY` (locally in `.env.local`, on Vercel in Settings → Environment Variables) and `npm install && npm run dev`.
+Stack: Next.js on Vercel, Postgres on Supabase. In the Supabase SQL Editor paste and run `supabase/setup_all.sql` (one file), or the parts in order: `supabase/01_schema.sql` → `02_normalisation.sql` → `03_resolution.sql` → `04_views_segments.sql` → `05_security.sql` → `06_seed_sources.sql` → `07_run.sql`. Then set `NEXT_PUBLIC_SUPABASE_URL` and `NEXT_PUBLIC_SUPABASE_ANON_KEY` (locally in `.env.local`, on Vercel in Settings → Environment Variables) and `npm install && npm run dev`.
 
 The data is regenerated with `python3 scripts/generate_data.py` (fixed seed) and turned into SQL with `python3 scripts/csv_to_sql.py`. The defects injected on purpose are listed in [data/defects_injected.md](data/defects_injected.md).
 
