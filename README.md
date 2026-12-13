@@ -1,6 +1,6 @@
 # Dojo Kaizen CRM
 
-**Live:** https://YOUR-PROJECT.vercel.app  ·  **Code:** this repository  ·  All data is invented.
+**Live:** https://kaizen-crm-ochre.vercel.app  ·  **Code:** this repository  ·  All data is invented.
 
 ## The business and the problem
 
