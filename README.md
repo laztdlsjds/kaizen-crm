@@ -84,4 +84,4 @@ Stack: Next.js on Vercel, Postgres on Supabase. In the Supabase SQL Editor paste
 
 The data is regenerated with `python3 scripts/generate_data.py` (fixed seed) and turned into SQL with `python3 scripts/csv_to_sql.py`. The defects injected on purpose are listed in [data/defects_injected.md](data/defects_injected.md).
 
-Other documents: [AI log](docs/ai-log.md) · [video script](docs/video-script.md).
+Other documents: [AI log](docs/ai-log.md).
